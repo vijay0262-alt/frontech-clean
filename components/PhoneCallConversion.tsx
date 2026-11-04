@@ -23,6 +23,9 @@ export default function PhoneCallConversion() {
       gtag('event', 'conversion', {
         send_to: 'AW-18513655727/yw6QCNWvlJ8dEK_v__tE',
       })
+      gtag('event', 'conversion', {
+        send_to: 'AW-18513655727/eaE8CJ7vlbIdEK_v__tE',
+      })
     }
     document.addEventListener('click', onClick)
     return () => document.removeEventListener('click', onClick)
