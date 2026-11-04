@@ -5,6 +5,7 @@ import { useEffect } from 'react'
 declare global {
   interface Window {
     gtag?: (...args: unknown[]) => void
+    dataLayer?: unknown[]
   }
 }
 
@@ -13,7 +14,13 @@ export default function PhoneCallConversion() {
     const onClick = (e: MouseEvent) => {
       const target = e.target as HTMLElement | null
       if (!target?.closest('a[href^="tel:"]')) return
-      window.gtag?.('event', 'conversion', {
+      const gtag =
+        window.gtag ??
+        ((...args: unknown[]) => {
+          window.dataLayer = window.dataLayer || []
+          window.dataLayer.push(args)
+        })
+      gtag('event', 'conversion', {
         send_to: 'AW-18513655727/yw6QCNWvlJ8dEK_v__tE',
       })
     }
