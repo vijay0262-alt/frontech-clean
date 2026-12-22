@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import PolicyLayout, { PolicySection, PolicyList } from '@/components/PolicyLayout'
 
 export const metadata: Metadata = {
-  title: 'Cookie Policy | FrontechSecurity',
+  title: 'Cookie Policy',
   description: 'How FrontechSecurity uses cookies and tracking technologies on its website.',
   alternates: { canonical: 'https://frontechsecurity.com/cookie-policy' },
 }

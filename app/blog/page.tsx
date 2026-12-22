@@ -8,7 +8,7 @@ import Reveal from '@/components/Reveal'
 const BASE = 'https://frontechsecurity.com'
 
 export const metadata: Metadata = {
-  title: 'Security Camera & Smart Home Guides | FrontechSecurity Blog',
+  title: 'Security Camera & Smart Home Guides',
   description:
     'Practical guides on security camera selection, placement, Wi-Fi optimization and doorbell installation — written by the installers at FrontechSecurity.',
   keywords: [
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: `${BASE}/blog` },
   openGraph: {
-    title: 'Security Camera & Smart Home Guides | FrontechSecurity Blog',
+    title: 'Security Camera & Smart Home Guides',
     description:
       'Practical guides on security camera selection, placement, Wi-Fi optimization and doorbell installation — written by the installers at FrontechSecurity.',
     url: `${BASE}/blog`,

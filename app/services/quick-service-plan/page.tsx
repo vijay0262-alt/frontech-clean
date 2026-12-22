@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   ].join(', '),
   alternates: { canonical: PAGE_URL },
   openGraph: {
-    title: 'Security Camera Service Plans | $9.99/month — FrontechSecurity',
+    title: 'Security Camera Service Plans | $9.99/month',
     description: 'Resolve cameras offline, app failures, and firmware issues — 7 days a week by phone or guided. Plans from $9.99/month. USA & Canada.',
     url: PAGE_URL,
     type: 'website',
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Security Camera Service Plans | $9.99/month | FrontechSecurity',
+    title: 'Security Camera Service Plans | $9.99/month',
     description: 'Resolve any camera or doorbell issue fast by phone — 7 days a week. USA & Canada.',
     images: [`${BASE}/og-image.png`],
   },
@@ -71,7 +71,6 @@ const pageSchema = {
         { '@type': 'Offer', name: 'Monthly Service Plan', price: '9.99', priceCurrency: 'USD', description: 'Unlimited phone and guided assistance, cancel anytime.' },
         { '@type': 'Offer', name: 'Annual Service Plan', price: '99.99', priceCurrency: 'USD', description: 'Best value — unlimited assistance plus 2 on-site visits and system health check.' },
       ],
-      aggregateRating: { '@type': 'AggregateRating', ratingValue: '4.9', reviewCount: '2400', bestRating: '5' },
     },
     {
       '@type': 'FAQPage',

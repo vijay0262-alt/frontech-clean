@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import PolicyLayout, { PolicySection, PolicyList } from '@/components/PolicyLayout'
 
 export const metadata: Metadata = {
-  title: 'Refund Policy | FrontechSecurity',
+  title: 'Refund Policy',
   description: 'FrontechSecurity refund and satisfaction guarantee policy for installation and services.',
   alternates: { canonical: 'https://frontechsecurity.com/refund-policy' },
 }

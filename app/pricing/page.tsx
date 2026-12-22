@@ -6,7 +6,7 @@ const BASE = 'https://frontechsecurity.com'
 const PAGE_URL = `${BASE}/pricing`
 
 export const metadata: Metadata = {
-  title: 'Pricing Plans | Security Camera & Doorbell Installation — FrontechSecurity',
+  title: 'Pricing Plans | Security Camera & Doorbell Installation',
   description: 'Transparent pricing for security camera and smart doorbell installation. One-time install from $49.99, monthly assistance $9.99/mo, annual plan $99.99. No hidden fees. Call +1 (844) 966-7866.',
   keywords: [
     'security camera installation pricing',
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   ].join(', '),
   alternates: { canonical: PAGE_URL },
   openGraph: {
-    title: 'Pricing Plans | Security Camera & Doorbell Installation — FrontechSecurity',
+    title: 'Pricing Plans | Security Camera & Doorbell Installation',
     description: 'One-time install from $49.99. Monthly assistance $9.99/mo. Annual plan $99.99/yr. No hidden fees. Transparent pricing.',
     url: PAGE_URL,
     type: 'website',
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Pricing Plans | Security Camera Installation — FrontechSecurity',
+    title: 'Pricing Plans | Security Camera Installation',
     description: 'One-time install from $49.99. Monthly assistance $9.99/mo. No hidden fees.',
     images: [`${BASE}/og-image.png`],
   },

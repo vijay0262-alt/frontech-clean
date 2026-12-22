@@ -14,7 +14,7 @@ import Reveal from '@/components/Reveal'
 const BASE = 'https://frontechsecurity.com'
 
 export const metadata: Metadata = {
-  title: 'Security Camera Installation & Smart Doorbell Setup | USA & Canada — FrontechSecurity',
+  title: 'Security Camera Installation & Smart Doorbell Setup | USA & Canada',
   description: 'Professional security camera installation and smart doorbell setup service. Ring, Arlo, Nest, Blink & all brands. Same-day service from $49.99. Certified technicians across USA & Canada. Call +1 (844) 966-7866.',
   keywords: [
     'security camera installation',
@@ -78,7 +78,7 @@ export const metadata: Metadata = {
   ].join(', '),
   alternates: { canonical: BASE },
   openGraph: {
-    title: 'Security Camera Installation & Smart Doorbell Setup | USA & Canada — FrontechSecurity',
+    title: 'Security Camera Installation & Smart Doorbell Setup | USA & Canada',
     description: 'Expert installation for Ring, Arlo, Nest, Blink & all brands. Same-day service from $49.99. Certified technicians across USA & Canada.',
     url: BASE,
     type: 'website',
@@ -87,7 +87,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Security Camera Installation & Smart Doorbell Setup | FrontechSecurity',
+    title: 'Security Camera Installation & Smart Doorbell Setup',
     description: 'Expert installation for Ring, Arlo, Nest, Blink & all brands. Same-day service from $49.99. USA & Canada.',
     images: [`${BASE}/og-image.png`],
   },
@@ -97,41 +97,12 @@ const homePageSchema = {
   '@context': 'https://schema.org',
   '@graph': [
     {
-      '@type': 'LocalBusiness',
-      '@id': `${BASE}#business`,
-      name: 'FrontechSecurity',
-      url: BASE,
-      telephone: '+18449667866',
-      email: 'info@frontechsecurity.com',
-      address: {
-        '@type': 'PostalAddress',
-        streetAddress: '7430 Pasito Ave',
-        addressLocality: 'Rancho Cucamonga',
-        addressRegion: 'CA',
-        postalCode: '91730',
-        addressCountry: 'US',
-      },
-      geo: { '@type': 'GeoCoordinates', latitude: 34.1064, longitude: -117.5931 },
-      openingHours: 'Mo-Su 07:00-22:00',
-      priceRange: '$$',
-      areaServed: [
-        { '@type': 'Country', name: 'United States' },
-        { '@type': 'Country', name: 'Canada' },
-      ],
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '4.9',
-        reviewCount: '2400',
-        bestRating: '5',
-      },
-    },
-    {
       '@type': 'Service',
       '@id': `${BASE}#service`,
       name: 'Security Camera Installation Service',
       serviceType: 'Security Camera Installation',
       description: 'Professional indoor and outdoor security camera installation by certified technicians across USA and Canada. Includes mounting, cable routing, night vision setup, motion detection configuration, cloud and local recording setup, and full mobile app configuration.',
-      provider: { '@type': 'LocalBusiness', name: 'FrontechSecurity', url: BASE },
+      provider: { '@id': `${BASE}/#business` },
       areaServed: [
         { '@type': 'Country', name: 'United States' },
         { '@type': 'Country', name: 'Canada' },
@@ -150,7 +121,7 @@ const homePageSchema = {
       name: 'Smart Doorbell Installation Service',
       serviceType: 'Video Doorbell Installation',
       description: 'Professional smart doorbell installation for Ring, Google Nest, Arlo, Eufy, Wyze, and all major brands. Includes old doorbell removal, wiring, mounting, Wi-Fi pairing, chime setup, app installation on all devices, and full walkthrough.',
-      provider: { '@type': 'LocalBusiness', name: 'FrontechSecurity', url: BASE },
+      provider: { '@id': `${BASE}/#business` },
       areaServed: [
         { '@type': 'Country', name: 'United States' },
         { '@type': 'Country', name: 'Canada' },

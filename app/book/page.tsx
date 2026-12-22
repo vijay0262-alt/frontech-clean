@@ -5,7 +5,7 @@ const BASE = 'https://frontechsecurity.com'
 const PAGE_URL = `${BASE}/book`
 
 export const metadata: Metadata = {
-  title: 'Book Security Camera or Doorbell Installation — Same-Day Available | FrontechSecurity',
+  title: 'Book Security Camera or Doorbell Installation — Same-Day Available',
   description: 'Schedule your security camera or smart doorbell installation online in under 2 minutes. Same-day appointments available across USA & Canada from $49.99. Call +1 (844) 966-7866.',
   keywords: [
     'book security camera installation',
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   ].join(', '),
   alternates: { canonical: PAGE_URL },
   openGraph: {
-    title: 'Book Your Security Camera or Doorbell Installation | FrontechSecurity',
+    title: 'Book Your Security Camera or Doorbell Installation',
     description: 'Schedule installation in under 2 minutes. Same-day slots available. Certified technicians across USA & Canada from $49.99.',
     url: PAGE_URL,
     type: 'website',
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Book Security Camera Installation | FrontechSecurity',
+    title: 'Book Security Camera Installation',
     description: 'Schedule same-day installation. USA & Canada. From $49.99.',
     images: [`${BASE}/og-image.png`],
   },

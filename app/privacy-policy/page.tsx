@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import PolicyLayout, { PolicySection, PolicyList } from '@/components/PolicyLayout'
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy | FrontechSecurity',
+  title: 'Privacy Policy',
   description: 'How FrontechSecurity collects, uses, and protects your personal information.',
   alternates: { canonical: 'https://frontechsecurity.com/privacy-policy' },
 }

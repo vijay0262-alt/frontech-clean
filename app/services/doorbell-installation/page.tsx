@@ -7,7 +7,7 @@ const BASE = 'https://frontechsecurity.com'
 const PAGE_URL = `${BASE}/services/doorbell-installation`
 
 export const metadata: Metadata = {
-  title: 'Smart Doorbell Installation Service Near Me | Ring, Nest, Arlo — FrontechSecurity',
+  title: 'Smart Doorbell Installation Service Near Me | Ring, Nest, Arlo',
   description: 'Expert video doorbell installation & service. Ring, Nest, Arlo, Blink & all brands. Resolve not connecting, not working, offline issues. Professional setup & diagnostics. Same-day service USA & Canada from $49.99. Call +1 (844) 966-7866.',
   keywords: [
     'Ring doorbell installation',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   ].join(', '),
   alternates: { canonical: PAGE_URL },
   openGraph: {
-    title: 'Smart Doorbell Installation Near Me — Ring, Nest, Arlo | FrontechSecurity',
+    title: 'Smart Doorbell Installation Near Me — Ring, Nest, Arlo',
     description: 'Certified installation of Ring, Google Nest, Arlo, Eufy, Wyze, and all video doorbell brands. Same-day across USA & Canada from $49.99. Call now.',
     url: PAGE_URL,
     type: 'website',
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Smart Doorbell Installation Near Me | FrontechSecurity',
+    title: 'Smart Doorbell Installation Near Me',
     description: 'Certified Ring, Nest, Arlo, Eufy doorbell installation. Same-day service. USA & Canada from $49.99.',
     images: [`${BASE}/og-image.png`],
   },
@@ -64,7 +64,6 @@ const pageSchema = {
       provider: { '@type': 'LocalBusiness', name: 'FrontechSecurity', url: BASE },
       areaServed: [{ '@type': 'Country', name: 'United States' }, { '@type': 'Country', name: 'Canada' }],
       offers: { '@type': 'Offer', priceCurrency: 'USD', price: '49.99', description: 'Complete installation service including app setup and chime. No payment until complete.' },
-      aggregateRating: { '@type': 'AggregateRating', ratingValue: '4.9', reviewCount: '2400', bestRating: '5' },
     },
     {
       '@type': 'FAQPage',

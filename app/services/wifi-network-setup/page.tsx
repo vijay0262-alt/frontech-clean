@@ -7,7 +7,7 @@ const BASE = 'https://frontechsecurity.com'
 const PAGE_URL = `${BASE}/services/wifi-network-setup`
 
 export const metadata: Metadata = {
-  title: 'Wi-Fi & Network Setup for Security Cameras — Router, Extender & Anywhere Access | FrontechSecurity',
+  title: 'Wi-Fi & Network Setup for Security Cameras — Router, Extender & Anywhere Access',
   description: 'Professional Wi-Fi optimization for security cameras and smart doorbells — router config, extender installation, port forwarding, and anywhere access setup. USA & Canada. Call +1 (844) 966-7866.',
   keywords: [
     'wifi setup for security cameras',
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   ].join(', '),
   alternates: { canonical: PAGE_URL },
   openGraph: {
-    title: 'Wi-Fi & Network Setup for Security Cameras — FrontechSecurity',
+    title: 'Wi-Fi & Network Setup for Security Cameras',
     description: 'Expert network optimization so your cameras and doorbells stay online 24/7. Router config, extenders, port forwarding, anywhere access. USA & Canada.',
     url: PAGE_URL,
     type: 'website',
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Wi-Fi & Network Setup for Security Cameras | FrontechSecurity',
+    title: 'Wi-Fi & Network Setup for Security Cameras',
     description: 'Resolve disconnecting cameras with expert Wi-Fi and network optimization. USA & Canada.',
     images: [`${BASE}/og-image.png`],
   },

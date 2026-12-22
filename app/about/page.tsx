@@ -6,7 +6,7 @@ const BASE = 'https://frontechsecurity.com'
 const PAGE_URL = `${BASE}/about`
 
 export const metadata: Metadata = {
-  title: 'About Us | Security Camera & Doorbell Installation Experts — FrontechSecurity',
+  title: 'About Us | Security Camera & Doorbell Installation Experts',
   description: 'Learn about FrontechSecurity — a team of certified smart home security technicians proudly serving USA & Canada. 12,000+ devices installed, 4.9★ rating, 8+ years experience. Professional, trusted, and available 7 days a week.',
   keywords: [
     'about FrontechSecurity',

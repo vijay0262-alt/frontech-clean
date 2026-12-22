@@ -7,7 +7,7 @@ const BASE = 'https://frontechsecurity.com'
 const PAGE_URL = `${BASE}/services/security-camera-installation`
 
 export const metadata: Metadata = {
-  title: 'Security Camera Installation Service Near Me | USA & Canada — FrontechSecurity',
+  title: 'Security Camera Installation Service Near Me | USA & Canada',
   description: 'Expert security camera installation & professional service. Ring, Arlo, Blink, Reolink, ADT & all brands. Resolve not connecting, not working issues. Professional setup & diagnostics. Same-day service USA & Canada. Call +1 (844) 966-7866.',
   keywords: [
     'security camera installation',
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   ].join(', '),
   alternates: { canonical: PAGE_URL },
   openGraph: {
-    title: 'Security Camera Installation Service Near Me — FrontechSecurity',
+    title: 'Security Camera Installation Service Near Me',
     description: 'Certified technicians install indoor & outdoor security cameras — HD/4K, night vision, motion zones, app setup. Same-day across USA & Canada from $49.99.',
     url: PAGE_URL,
     type: 'website',
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Security Camera Installation Near Me | FrontechSecurity',
+    title: 'Security Camera Installation Near Me',
     description: 'Certified security camera installation — HD/4K, all brands, same-day service. USA & Canada from $49.99.',
     images: [`${BASE}/og-image.png`],
   },
@@ -70,7 +70,6 @@ const pageSchema = {
       provider: { '@type': 'LocalBusiness', name: 'FrontechSecurity', url: BASE },
       areaServed: [{ '@type': 'Country', name: 'United States' }, { '@type': 'Country', name: 'Canada' }],
       offers: { '@type': 'Offer', priceCurrency: 'USD', lowPrice: '49.99', offerCount: '4', description: 'Installation service only — hardware not included. No payment collected until job complete.' },
-      aggregateRating: { '@type': 'AggregateRating', ratingValue: '4.9', reviewCount: '2400', bestRating: '5' },
     },
     {
       '@type': 'FAQPage',

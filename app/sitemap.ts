@@ -5,8 +5,8 @@ const BASE_URL = 'https://frontechsecurity.com'
 
 // Dates reflect real content last-updated timestamps for accurate crawl prioritization
 const DATES = {
-  core:    new Date('2026-03-03'),
-  service: new Date('2026-03-03'),
+  core:    new Date('2026-12-22'),
+  service: new Date('2026-12-22'),
   legal:   new Date('2025-12-01'),
 }
 

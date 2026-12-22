@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   ].join(', '),
   alternates: { canonical: PAGE_URL },
   openGraph: {
-    title: 'Contact FrontechSecurity — Rancho Cucamonga, CA | +1 (844) 966-7866',
+    title: 'Contact Us — Rancho Cucamonga, CA | +1 (844) 966-7866',
     description: 'Reach our team by phone, email, or contact form. Available 7 days a week 7AM–10PM. Located at 7430 Pasito Ave, Rancho Cucamonga, CA 91730.',
     url: PAGE_URL,
     type: 'website',

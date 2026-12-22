@@ -5,7 +5,7 @@ const BASE = 'https://frontechsecurity.com'
 const PAGE_URL = `${BASE}/faq`
 
 export const metadata: Metadata = {
-  title: 'FAQ - Security Camera Installation, Doorbell Setup, Pricing & Service | FrontechSecurity',
+  title: 'FAQ - Security Camera Installation, Doorbell Setup, Pricing & Service',
   description: 'Frequently asked questions about security camera installation, smart doorbell setup, pricing plans, service areas, diagnostics, and professional service. Get answers to all your questions. Call +1 (844) 966-7866.',
   keywords: [
     'security camera installation FAQ',
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   ].join(', '),
   alternates: { canonical: PAGE_URL },
   openGraph: {
-    title: 'FAQ - Security Camera Installation, Doorbell Setup & Service | FrontechSecurity',
+    title: 'FAQ - Security Camera Installation, Doorbell Setup & Service',
     description: 'Get answers to all your questions about security camera installation, smart doorbell setup, pricing, and professional service. USA & Canada.',
     url: PAGE_URL,
     type: 'website',
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'FAQ - Security Camera Installation & Doorbell Setup | FrontechSecurity',
+    title: 'FAQ - Security Camera Installation & Doorbell Setup',
     description: 'Find answers to common questions about installation, pricing, and service. USA & Canada.',
     images: [`${BASE}/og-image.png`],
   },

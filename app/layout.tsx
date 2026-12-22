@@ -193,17 +193,6 @@ const jsonLd = {
           { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Security Camera Service Plans', url: `${BASE_URL}/services/quick-service-plan` }, price: '9.99', priceCurrency: 'USD' },
         ],
       },
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '4.9',
-        reviewCount: '2400',
-        bestRating: '5',
-        worstRating: '1',
-      },
-      review: [
-        { '@type': 'Review', reviewRating: { '@type': 'Rating', ratingValue: '5' }, author: { '@type': 'Person', name: 'Michael R.' }, reviewBody: 'Technician arrived on time, installed 4 cameras, and set up the app on all our phones. Professional and fast.' },
-        { '@type': 'Review', reviewRating: { '@type': 'Rating', ratingValue: '5' }, author: { '@type': 'Person', name: 'Sarah T.' }, reviewBody: 'Ring doorbell installed perfectly. They even resolved my weak Wi-Fi signal so it stays connected. Highly recommend.' },
-      ],
       sameAs: [
         'https://www.facebook.com/frontechsecurity',
         'https://www.instagram.com/frontechsecurity',

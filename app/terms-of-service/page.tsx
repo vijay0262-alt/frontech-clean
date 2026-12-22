@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import PolicyLayout, { PolicySection, PolicyList } from '@/components/PolicyLayout'
 
 export const metadata: Metadata = {
-  title: 'Terms of Service | FrontechSecurity',
+  title: 'Terms of Service',
   description: 'Terms and conditions governing the use of FrontechSecurity services.',
   alternates: { canonical: 'https://frontechsecurity.com/terms-of-service' },
 }

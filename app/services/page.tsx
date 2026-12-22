@@ -10,7 +10,7 @@ const BASE = 'https://frontechsecurity.com'
 const PAGE_URL = `${BASE}/services`
 
 export const metadata: Metadata = {
-  title: 'Security Camera Installation, Doorbell Setup & Services | FrontechSecurity',
+  title: 'Security Camera Installation, Doorbell Setup & Services',
   description: 'Expert security camera installation, smart doorbell setup, Wi-Fi network optimization, and ongoing expert service — certified technicians across USA & Canada. Same-day service from $49.99. Call +1 (844) 966-7866.',
   keywords: [
     'security camera installation service',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   ].join(', '),
   alternates: { canonical: PAGE_URL },
   openGraph: {
-    title: 'Security Camera & Doorbell Installation Services | FrontechSecurity',
+    title: 'Security Camera & Doorbell Installation Services',
     description: 'Camera mounting, doorbell setup, Wi-Fi optimization, and service plans. Certified technicians across USA & Canada. Same-day from $49.99.',
     url: PAGE_URL,
     type: 'website',
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Security Camera & Doorbell Installation Services | FrontechSecurity',
+    title: 'Security Camera & Doorbell Installation Services',
     description: 'Expert installation services across USA & Canada. Same-day from $49.99.',
     images: [`${BASE}/og-image.png`],
   },
