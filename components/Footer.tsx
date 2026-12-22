@@ -14,6 +14,7 @@ const services = [
 const company = [
   { label: 'About Us', href: '/about' },
   { label: 'Pricing Plans', href: '/pricing' },
+  { label: 'Service Areas', href: '/locations' },
   { label: 'Contact Us', href: '/contact' },
   { label: 'Schedule Installation', href: '/book' },
   { label: 'FAQ', href: '/faq' },

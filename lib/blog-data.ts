@@ -385,6 +385,324 @@ export const blogPosts: BlogPost[] = [
     ],
     relatedSlugs: ['wifi-for-security-cameras', 'camera-placement-mistakes', 'wired-vs-wireless-cameras'],
   },
+  {
+    slug: 'security-camera-installation-cost-2026',
+    title: 'How Much Does Security Camera Installation Cost in 2026?',
+    excerpt:
+      'Professional installation runs $50–$130 per camera depending on wiring, mounting surface, and height — but the quote is only half the cost picture. Here is the full breakdown, including the costs people forget.',
+    description:
+      'Real 2026 security camera installation costs: per-camera labor rates, wired vs wireless pricing, what drives quotes up, and the hidden costs of subscriptions and storage most guides skip.',
+    date: '2026-03-12',
+    readTime: '8 min read',
+    category: 'Cost Guide',
+    image: {
+      src: 'https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=1200&q=80',
+      alt: 'Security camera mounted under the eaves of a house',
+    },
+    sections: [
+      {
+        heading: 'The Short Answer: What Professional Installation Actually Costs',
+        paragraphs: [
+          'Across the USA and Canada in 2026, professional installation of a single camera typically costs $50–$130 in labor. At the low end: a wireless camera mounted at first-floor height on wood siding, paired to an existing app account. At the high end: a wired camera at second-story height on brick or stucco, with cable routed through walls to an NVR. Most standard suburban installs land in the middle, and per-camera cost drops as camera count rises because setup, planning, and network configuration are shared across the job.',
+          'For a typical 4-camera home system, expect total labor in the $130–$400 range depending on the mix of positions. That is labor only — you buy the hardware separately, which is actually to your benefit: you choose the equipment tier and keep the receipts and warranties in your own name.',
+        ],
+      },
+      {
+        heading: 'What Drives the Price Up or Down',
+        paragraphs: [
+          'Mounting surface is the first variable. Wood and vinyl siding are fast. Brick, stucco, and stone require masonry bits, anchors, and care — slower work that costs more per camera. Height is the second: anything requiring an extension ladder adds time and safety overhead. Wiring is the biggest factor of all. A camera that needs a cable run through a finished wall or a long attic pull can take three times longer than a wireless mount at the same position.',
+          'The invisible work matters too. Proper installation includes weatherproofing penetrations, configuring motion zones so you are not spammed with alerts, setting up the app for every household member, and testing night vision after dark. Cheap quotes usually mean skipping exactly these steps — which is why so many service calls are fixing someone else\'s rushed install.',
+        ],
+      },
+      {
+        heading: 'The Costs Everyone Forgets: Subscriptions and Storage',
+        paragraphs: [
+          'Hardware and labor are one-time costs. Subscriptions are forever. Most mainstream cameras — Ring, Nest, Arlo, Blink — lock useful features behind monthly fees: cloud recording history, person detection, package alerts. A four-camera household commonly pays $10–$25 per month, every month, which over five years exceeds the original hardware cost. Before choosing a camera brand, price the subscription for your camera count, not the starter plan.',
+          'The alternative is local storage: an NVR or microSD cards with no monthly fee. The upfront cost is higher and footage is vulnerable if the recorder itself is stolen, but for multi-camera households the math usually favors local storage within two to three years. Hybrid setups — local recording with cloud backup for critical cameras — are the sweet spot many people end up at.',
+        ],
+      },
+      {
+        heading: 'Wired vs Wireless: The Real Cost Difference',
+        paragraphs: [
+          'Wireless cameras cost less to install — sometimes half the labor of wired — because there is no cable to run. But battery cameras have their own maintenance cost: recharging or replacing batteries several times a year, climbing the ladder each time. In cold climates batteries drain faster and in hot climates they degrade faster, so the maintenance cycle shortens.',
+          'Wired and PoE cameras cost more upfront in labor but then disappear into the background: no batteries, no charging ladder trips, more reliable connectivity, and better continuous recording options. For cameras you expect to keep five years or more, wired almost always wins on total cost. For a single doorbell or a renter-friendly temporary setup, wireless wins on flexibility.',
+        ],
+      },
+      {
+        heading: 'How to Get a Quote You Can Actually Compare',
+        paragraphs: [
+          'When comparing installers, ask what the quote includes beyond the mounting: weatherproofing, app configuration for all users, motion zone tuning, and a post-install walkthrough. Ask whether cable concealment is included or extra. Ask if they install customer-supplied hardware — many do, and it usually saves money versus bundled equipment markups.',
+          'A quote that is dramatically cheaper than others is usually cheaper for a reason that shows up later: unsealed penetrations that leak, cables draped rather than routed, cameras pointed rather than positioned. The most expensive installation is the one you pay for twice.',
+        ],
+      },
+    ],
+    relatedSlugs: ['wired-vs-wireless-cameras', 'how-to-choose-security-cameras-2026', 'professional-doorbell-installation-what-to-expect'],
+  },
+  {
+    slug: 'ring-doorbell-not-connecting',
+    title: 'Ring Doorbell Not Connecting to Wi-Fi? The Fixes That Actually Work',
+    excerpt:
+      'The single most common doorbell problem we get called about — and it is almost never the doorbell\'s fault. Work through these causes in order before you factory-reset anything.',
+    description:
+      'Why Ring doorbells fail to connect or keep dropping offline: band steering, signal strength at the door, chime power issues, and the router settings that fix most cases in minutes.',
+    date: '2026-03-18',
+    readTime: '7 min read',
+    category: 'Troubleshooting',
+    image: {
+      src: 'https://images.unsplash.com/photo-1585771724684-38269d6639fd?auto=format&fit=crop&w=1200&q=80',
+      alt: 'Video doorbell mounted beside a front door',
+    },
+    sections: [
+      {
+        heading: 'Start Here: It Is Usually the Network, Not the Doorbell',
+        paragraphs: [
+          'When a Ring doorbell will not connect, most people blame the device. In the majority of service calls, the doorbell is fine — the problem is the network it is being asked to join. Two specific router behaviors cause most failures: band steering and WPA3-only security. Understanding them saves you an hour of frustration.',
+          'Band steering is your router trying to be helpful by merging 2.4 GHz and 5 GHz into one network name. Ring doorbells only use 2.4 GHz. When setup fails repeatedly at the network-joining step, the merged network is usually why. The fix: log into your router, split the bands into separate names — even temporarily — connect the doorbell to the 2.4 GHz network, then merge them back if you want. The doorbell remembers the correct band once joined.',
+        ],
+      },
+      {
+        heading: 'Check Security Settings: WPA3 and Password Gotchas',
+        paragraphs: [
+          'Many newer routers ship with WPA3 security enabled, sometimes in WPA3-only mode. Most Ring models predate reliable WPA3 support. If your doorbell sees the network but fails every time at the password stage, set the router to WPA2/WPA3 mixed mode — or plain WPA2 for the 2.4 GHz band. This single change fixes a large share of stubborn setups.',
+          'Also check the password itself: smart home devices occasionally choke on certain special characters. If your Wi-Fi password contains characters like ampersands or quotes, test with a temporary simpler password to rule this out.',
+        ],
+      },
+      {
+        heading: 'Signal Strength at the Door Is Not Signal Strength in the House',
+        paragraphs: [
+          'Your phone shows full bars in the hallway, so you assume the doorbell has coverage. But the doorbell lives outside — behind a wall, often a brick or stone one, sometimes with a metal door or metal screen in the way. Exterior walls routinely cut signal by half or more, and mirrored or low-E glass in storm doors makes it worse.',
+          'Check the actual signal in the Ring app: Device Health shows RSSI, the real signal number. Anything weaker than about -65 dBm will cause flaky behavior — delayed notifications, failed live view, random offline events. If yours is weak, the honest fix is moving the network closer: a mesh node or extender near the front of the house. Relocating the router a few rooms closer often transforms reliability.',
+        ],
+      },
+      {
+        heading: 'When It Connects but Keeps Dropping Offline',
+        paragraphs: [
+          'Intermittent dropouts have their own shortlist of causes. Hardwired doorbells depend on the existing doorbell transformer, and many older homes have underpowered transformers — the doorbell works but slowly starves, eventually going offline when the battery supplement empties. If your wired Ring drops offline in cold weather first, suspect the transformer: cold increases power demand and marginal transformers fail exactly then.',
+          'Router-side, the classic culprit is automatic channel selection. Your router hops channels chasing the cleanest airtime, and some doorbells handle the hop badly. Setting the 2.4 GHz band to a fixed channel — 1, 6, or 11, whichever is quietest locally — stabilizes many flaky installations.',
+        ],
+      },
+      {
+        heading: 'The Ordered Checklist Before You Reset',
+        paragraphs: [
+          'Before factory-resetting anything, work the list: reboot the router first, then the doorbell. Confirm you are joining the 2.4 GHz band with WPA2-compatible security. Check RSSI in Device Health. Test with a phone hotspot — if the doorbell connects instantly to a hotspot, the device is healthy and your network is definitively the problem, which tells you exactly where to focus.',
+          'A factory reset is the last step, not the first — it wipes settings without fixing any of the causes above. And if the underlying issue is a dead zone or an aging transformer, no amount of resetting will solve it. That is the point where a professional diagnostic pays for itself in one visit versus an afternoon of trial and error.',
+        ],
+      },
+    ],
+    relatedSlugs: ['wifi-for-security-cameras', 'professional-doorbell-installation-what-to-expect', 'monthly-camera-checkup-checklist'],
+  },
+  {
+    slug: 'renter-friendly-security-cameras',
+    title: 'Security Cameras for Renters: No-Drill Options That Actually Work',
+    excerpt:
+      'You do not need to own the walls to monitor your home. The honest guide to renter-friendly cameras — what works without drilling, what your lease actually restricts, and how to take everything with you.',
+    description:
+      'No-drill security camera options for renters and apartment dwellers: adhesive and window mounts, peephole cameras, lease rules, and setups that move with you.',
+    date: '2026-03-25',
+    readTime: '7 min read',
+    category: 'Buying Guide',
+    image: {
+      src: 'https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=1200&q=80',
+      alt: 'Compact indoor security camera on a shelf',
+    },
+    sections: [
+      {
+        heading: 'What Your Lease Actually Restricts',
+        paragraphs: [
+          'Most leases prohibit alterations — drilling holes, running cable, changing fixtures. What they rarely restrict is what you place inside your unit or attach non-destructively. Reading the actual alteration clause matters because the practical answer is often broader than renters assume: interior cameras need no permission at all, and exterior solutions exist that leave zero trace.',
+          'The other dimension is neighbor privacy, which matters regardless of tenure. Cameras in shared hallways or aimed at a neighbor\'s door create real legal exposure in many jurisdictions — and conflict even where legal. Position everything to capture your own door and interior, not common areas beyond what a peephole-style view naturally includes.',
+        ],
+      },
+      {
+        heading: 'The Peephole Camera: The Renter\'s Secret Weapon',
+        paragraphs: [
+          'If your door has a peephole, a peephole camera replaces it without any drilling into the door structure — the existing hole does the work. You get a legitimate doorbell-style camera view of whoever approaches, completely reversible when you move out. For apartment dwellers this is often the single best exterior option, because it uses what the building already provides.',
+          'The limitation is angle: peephole cameras see straight ahead, not down at packages. If package monitoring matters, pair one with an interior camera watching through a window, or accept the trade-off knowing entry attempts matter more than parcel watching for most renters.',
+        ],
+      },
+      {
+        heading: 'No-Drill Mounts: What Holds and What Fails',
+        paragraphs: [
+          'Adhesive mounts have improved dramatically. Quality VHB adhesive — the same family used to attach car trim — holds cameras firmly on smooth surfaces like glass, metal doors, and finished wood. The critical requirements: clean the surface with alcohol first, apply at moderate temperature, and let the adhesive cure a full day before hanging the camera. Most adhesive failures are installation failures.',
+          'Doorbell brackets that clamp around the door edge are the standard no-drill doorbell solution — the door itself closes onto the bracket, no penetration needed. Window-mounted indoor cameras avoid exterior mounting entirely: the camera watches through glass. Accept the trade-offs — glare at night means infrared reflects back uselessly, so window cameras work best with external lighting or color night vision modes.',
+        ],
+      },
+      {
+        heading: 'Interior Cameras: Underrated and Zero-Risk',
+        paragraphs: [
+          'Renters often fixate on the front door and overlook interior coverage — yet interior cameras are completely unrestricted, need no mounting hardware beyond a shelf, and capture what matters most: anyone actually inside. A camera covering the main entry from inside catches every entry and exit regardless of what the exterior allows.',
+          'The privacy flip side: interior cameras record your own household constantly. Use models with physical privacy shutters or reliable geofencing that disarms when you are home. A camera you unplug because it is annoying protects nothing — configure it so living with it is effortless.',
+        ],
+      },
+      {
+        heading: 'Plan for the Move From Day One',
+        paragraphs: [
+          'The renter\'s advantage is portability — buy with the move in mind. Battery or plug-in cameras travel; hardwired ones do not. Keep original mounting hardware in a labeled bag. Photograph each camera\'s position and settings before dismantling: recreating a working setup in a new place takes minutes when you documented the old one.',
+          'Wi-Fi is the moving-day gotcha: every camera needs rejoining to the new network. Rather than resetting everything, many systems let you update network settings per device in-app. Budget an hour of the move for camera migration — it is painless if planned and maddening if discovered at midnight in a new home.',
+        ],
+      },
+    ],
+    relatedSlugs: ['how-to-choose-security-cameras-2026', 'ring-doorbell-not-connecting', 'camera-placement-mistakes'],
+  },
+  {
+    slug: 'how-many-cameras-home-needs',
+    title: 'How Many Security Cameras Does a Home Actually Need?',
+    excerpt:
+      'Four? Eight? The honest answer depends on your property\'s geometry, not your budget anxiety. The walk-around method that answers the question for your specific home in twenty minutes.',
+    description:
+      'How to calculate the right camera count for your property: coverage zones, overlap strategy, blind spot analysis, and where extra cameras stop adding value.',
+    date: '2026-04-02',
+    readTime: '6 min read',
+    category: 'Planning',
+    image: {
+      src: 'https://images.unsplash.com/photo-1519567241046-7f570eee3ce6?auto=format&fit=crop&w=1200&q=80',
+      alt: 'House exterior with visible roofline and yard',
+    },
+    sections: [
+      {
+        heading: 'Forget the Number — Start With the Zones',
+        paragraphs: [
+          'The question "how many cameras" has no universal answer because cameras do not cover area — they cover zones. A zone is a specific place something can happen: the front approach, the driveway, the back door, the side gate. Count your zones and the camera count mostly answers itself. Most single-family homes have four to eight zones that genuinely matter.',
+          'Walk your property like a visitor with bad intentions. Where would you approach? Where is concealment? Which doors and windows are hidden from the street? Those hidden points — not the visible front — are where coverage earns its keep. The front door camera everyone installs first is honestly the least likely to capture a serious incident, though it is the most useful day-to-day.',
+        ],
+      },
+      {
+        heading: 'The Five Zones Almost Every Home Shares',
+        paragraphs: [
+          'Front approach first: not just the door, but the path leading to it — you want faces, not the backs of heads. Second, the driveway: vehicles are the most commonly targeted property most households own. Third, the back door or rear approach — statistically the preferred entry point because it is invisible from the street. Fourth, the weakest side access — the gate or side yard that connects front to back. Fifth, any detached structure: garage, shed, or anything with tools and equipment inside.',
+          'If your geometry allows one camera to cover two zones well — a corner position watching both the driveway and front walk, for instance — use it. Corners are force multipliers: one well-placed corner camera often replaces two mediocre straight-on positions.',
+        ],
+      },
+      {
+        heading: 'Where More Cameras Stop Helping',
+        paragraphs: [
+          'Coverage has diminishing returns, and recognizing the plateau saves money. Once every approach zone is covered with overlapping fields of view — meaning a person cannot cross the property invisible — additional cameras mostly add cost, notification noise, and maintenance. Eight well-planned cameras outperform twelve scattered ones.',
+          'The overlap principle matters more than raw count: zones should touch or slightly overlap so there is no invisible corridor between them. A single gap in coverage is the difference between a system and a collection of cameras. Plan on paper first — sketch the footprint, draw the coverage cones, look for the gaps.',
+        ],
+      },
+      {
+        heading: 'Interior Cameras Are a Separate Question',
+        paragraphs: [
+          'Exterior counting is about zones; interior counting is about chokepoints. One camera covering the main interior entry hall captures anyone inside regardless of how they entered — arguably the highest-value single camera in the house. Beyond that, interior cameras are a comfort and privacy trade-off each household makes differently.',
+          'A reasonable interior answer for most homes: one at the main entry, one covering the most valuables-dense area if desired, none in private spaces. Interior cameras in bedrooms or bathrooms are never appropriate, and even household members deserve a system they can live with — use privacy modes and geofencing so the system serves the household rather than surveilling it.',
+        ],
+      },
+      {
+        heading: 'The Twenty-Minute Exercise',
+        paragraphs: [
+          'Take your phone and walk the perimeter at dusk — the light condition most incidents happen in. At each potential camera position, hold the phone where the camera would mount and frame the shot. Is the zone covered? Are faces capture-able at useful distance, or just shapes? Is the position sheltered and serviceable? Twenty minutes of this answers the count question with evidence instead of guessing.',
+          'If the exercise reveals geometry that fights you — zones that cannot be covered cleanly, positions with no power options, long runs with no network reach — that is precisely the moment a professional consultation pays for itself. An installer who has solved the same geometry on a hundred similar homes will see options you will not.',
+        ],
+      },
+    ],
+    relatedSlugs: ['camera-placement-mistakes', 'how-to-choose-security-cameras-2026', 'wired-vs-wireless-cameras'],
+  },
+  {
+    slug: 'security-cameras-hoa-rules',
+    title: 'Security Cameras, HOAs, and the Law: What You Can Install Where',
+    excerpt:
+      'HOA approval processes, neighbor privacy rules, audio recording law, and the placement mistakes that turn a security upgrade into a legal headache — explained in plain language.',
+    description:
+      'The legal side of home security cameras: HOA architectural approval, neighbor privacy expectations, audio recording consent laws, and how to stay compliant.',
+    date: '2026-04-09',
+    readTime: '8 min read',
+    category: 'Legal & HOA',
+    image: {
+      src: 'https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=1200&q=80',
+      alt: 'Suburban street of houses viewed from the sidewalk',
+    },
+    sections: [
+      {
+        heading: 'The Baseline: What You Can Generally Do',
+        paragraphs: [
+          'In the USA and Canada, you may generally record video of your own property and anything visible from it — your cameras can capture the street, the sidewalk, and whatever passes in front of your home. The legal core everywhere is expectation of privacy: you may not point cameras where people reasonably expect privacy — into a neighbor\'s windows, their fenced private yard, or any interior space that is not yours.',
+          'The practical test is aim. A camera covering your driveway that incidentally catches a slice of the street is fine everywhere. The same camera tilted toward a neighbor\'s bedroom window is a problem everywhere — and "I meant it for security" is not a defense when the field of view says otherwise.',
+        ],
+      },
+      {
+        heading: 'HOA Rules: Read Before You Drill',
+        paragraphs: [
+          'Homeowner associations typically regulate exterior modifications, and cameras mounted on the structure often count. The common requirements: architectural approval before installation, sometimes restrictions on visible wiring, occasionally rules about camera visibility from the street. What HOAs generally cannot do is flatly prohibit security devices — but they can absolutely enforce process, and skipping approval is how homeowners end up in violation disputes over a $99 camera.',
+          'The painless path: submit before installing. Most HOA architectural requests for cameras approve quickly when the application is complete — a simple description of locations, the wiring approach, and how cables will be concealed. Professional installers deal with these constantly; a good one provides the documentation packet as part of the job.',
+        ],
+      },
+      {
+        heading: 'Audio Recording Is a Different Legal World',
+        paragraphs: [
+          'Video rules are permissive; audio rules are not. Many US states require all-party consent for recording conversations — meaning a camera microphone capturing a conversation between other people can literally be a crime in states like California, and Canadian criminal law similarly restricts intercepting private communications. This surprises people because cameras ship with microphones on.',
+          'The safe practice: disable audio recording on outdoor cameras, or at minimum understand that incidental ambient sound differs legally from recorded conversation. For doorbell two-way talk you are a party to the conversation — that is fine. The passive always-on microphone capturing sidewalk conversations is where risk lives. When in doubt, microphone off costs you almost nothing.',
+        ],
+      },
+      {
+        heading: 'Renters, Tenants, and Shared Spaces',
+        paragraphs: [
+          'Tenants face the lease layer on top of everything else: most leases prohibit alterations, and exterior mounting usually requires landlord consent. Interior cameras in your own unit need no permission — but cameras covering shared hallways or building entries implicate other residents\' privacy and landlord rules simultaneously.',
+          'Landlords installing cameras owe tenants even more care: common-area cameras must avoid any view into private units, and some jurisdictions require notice or signage. The multi-family golden rule is simple to state and easy to violate: cameras may watch shared access points, never private spaces, and the field of view must be defensible to the most privacy-sensitive person who lives there.',
+        ],
+      },
+      {
+        heading: 'The Practices That Keep You Out of Trouble',
+        paragraphs: [
+          'A handful of habits prevent almost every dispute. Position cameras to minimize incidental capture of neighbors\' property — many apps let you define privacy zones that black out portions of the frame; use them. Put up the small signage that often comes with camera systems: it is rarely legally required for residential video, but it eliminates any claim of secret recording and deters more effectively than the camera alone.',
+          'Finally, think about footage handling. Keeping recordings secure, not posting neighbors\' captured moments on social media, and deleting footage on a reasonable schedule are the difference between a security system and a liability. The homeowners who end up in disputes are almost never the ones who asked the careful questions upfront.',
+        ],
+      },
+    ],
+    relatedSlugs: ['renter-friendly-security-cameras', 'camera-placement-mistakes', 'how-many-cameras-home-needs'],
+  },
+  {
+    slug: 'ring-vs-nest-vs-arlo',
+    title: 'Ring vs Nest vs Arlo: An Installer\'s Honest Comparison',
+    excerpt:
+      'We install all three ecosystems every week and own none of them. The real differences — subscriptions, hardware durability, app quality, and which type of household each one actually fits.',
+    description:
+      'Ring vs Nest vs Arlo compared without brand bias: subscription costs, camera quality, reliability, ecosystem lock-in, and which system fits which household.',
+    date: '2026-04-16',
+    readTime: '9 min read',
+    category: 'Comparison',
+    image: {
+      src: 'https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=1200&q=80',
+      alt: 'Smart home devices arranged on a table',
+    },
+    sections: [
+      {
+        heading: 'Why This Comparison Has No Winner',
+        paragraphs: [
+          'Every week we install Ring, Nest, and Arlo systems — often in identical houses on the same street. The honest truth after hundreds of installs: all three ecosystems are good enough that the wrong choice is rarely about the hardware. The mistakes are mismatching the system to the household — buying into a subscription model you did not price, or choosing battery cameras for positions that need wired reliability.',
+          'What follows is what we actually tell customers who ask — the differences that matter in daily use, not spec-sheet noise.',
+        ],
+      },
+      {
+        heading: 'Ring: The Ecosystem Play',
+        paragraphs: [
+          'Ring\'s strength is breadth: doorbells, cameras, floodlights, alarm, all in one app that non-technical households actually use. The app is the best of the three for ordinary people — notifications are fast, the interface is obvious, shared-user setup is painless. Hardware quality is mid-tier: fine, not exceptional. Battery life in cold climates is mediocre.',
+          'The cost is the subscription. Ring is aggressively subscription-first: without Ring Protect you get live view and almost nothing else — no recording history at all. Price the plan for your camera count before committing, because the hardware prices look attractive precisely because the subscription carries the business model. Households allergic to monthly fees should look elsewhere.',
+        ],
+      },
+      {
+        heading: 'Nest: The Intelligence Play',
+        paragraphs: [
+          'Google Nest cameras have the smartest detection in the consumer market — the person/animal/vehicle/package classification genuinely works and cuts notification noise dramatically. The newer models include free on-device detection with a few hours of event history at no cost, the most generous free tier of the three. Video quality is excellent.',
+          'The trade-offs: the Google Home app is powerful but more confusing for non-technical users than Ring\'s, the hardware lineup is narrower, and full history requires Nest Aware. Nest fits households already in the Google ecosystem and people who value smart alerts over extensive hardware variety. The detection quality alone converts many noise-fatigued Ring refugees.',
+        ],
+      },
+      {
+        heading: 'Arlo: The Hardware Play',
+        paragraphs: [
+          'Arlo makes the best camera hardware of the three at the high end — better sensors, wider fields of view, genuinely superior night vision, and the most flexible mounting options. If your priority is image quality and hardware capability, Arlo leads. Their cameras also handle local storage better than competitors, partially escaping the subscription trap with the right base station setup.',
+          'The weaknesses are the app experience — functional but clunkier than Ring — and pricing that runs premium on both hardware and subscription tiers. Arlo fits enthusiasts and demanding positions: the long driveway shot, the wide side yard, anywhere image quality decides whether footage is useful or useless.',
+        ],
+      },
+      {
+        heading: 'The Decision Framework That Actually Works',
+        paragraphs: [
+          'Choose Ring if simplicity rules: mixed-technical households, families who need everyone using the app successfully, people who want doorbell plus cameras plus maybe alarm in one painless system — and who have priced the subscription and accepted it.',
+          'Choose Nest if you live in Google\'s world already, hate notification spam, and want the smartest alerts with a usable free tier. Choose Arlo if hardware quality tops your list, you have demanding camera positions, or you want the best path to local storage. And beyond all three: for larger permanent installations, wired PoE systems from UniFi or Reolink escape the subscription model entirely — a bigger upfront project that many multi-camera households should at least price before defaulting to the consumer brands.',
+        ],
+      },
+    ],
+    relatedSlugs: ['how-to-choose-security-cameras-2026', 'wired-vs-wireless-cameras', 'security-camera-installation-cost-2026'],
+  },
 ]
 
 export function getPostBySlug(slug: string): BlogPost | undefined {

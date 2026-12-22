@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next'
 import { blogPosts } from '@/lib/blog-data'
+import { locationCities } from '@/lib/locations-data'
 
 const BASE_URL = 'https://frontechsecurity.com'
 
@@ -35,6 +36,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(post.date),
       changeFrequency: 'monthly' as const,
       priority: 0.7,
+    })),
+
+    // Location landing pages — high commercial intent
+    { url: `${BASE_URL}/locations`, lastModified: DATES.service, changeFrequency: 'monthly', priority: 0.9 },
+    ...locationCities.map((c) => ({
+      url: `${BASE_URL}/locations/${c.slug}`,
+      lastModified: DATES.service,
+      changeFrequency: 'monthly' as const,
+      priority: 0.9,
     })),
 
     // Legal — low crawl priority, yearly
