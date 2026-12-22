@@ -703,6 +703,86 @@ export const blogPosts: BlogPost[] = [
     ],
     relatedSlugs: ['how-to-choose-security-cameras-2026', 'wired-vs-wireless-cameras', 'security-camera-installation-cost-2026'],
   },
+  {
+    slug: "how-to-choose-a-video-doorbell",
+    title: "How to Choose a Video Doorbell: A Field Technician's Guide",
+    excerpt: "Cut through the marketing noise. A veteran security installer breaks down wiring realities, subscription traps, and field-of-view trade-offs for US and Canadian homes.",
+    description: "Expert buying guide for video doorbells. Compare wired vs battery, subscription costs, resolution trade-offs, and chime compatibility for North American homes.",
+    date: "2026-12-23",
+    readTime: "6 min read",
+    category: "Buying Guide",
+    image: {
+      src: "https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=1200&q=80",
+      alt: "Security camera mounted on a home exterior",
+    },
+    sections: [
+      {
+        heading: "Wired vs. Battery: Power Realities in North American Winters",
+        paragraphs: [
+          'In residential security installation, power source dictates reliability. Battery-powered video doorbells offer easy setup because they mount anywhere without running low-voltage cable. However, chemistry dictates performance. Lithium-ion batteries degrade in sub-freezing temperatures common across Canada and the northern United States. When ambient temperatures drop below freezing, internal battery management systems disable charging to prevent permanent lithium plating, forcing units to drain rapidly under constant Wi-Fi load and motion activation. You will find yourself pulling the unit off its bracket to charge it every three to six weeks during winter months.',
+          'Hardwired units tap into your existing doorbell transformer, which typically outputs between 16 to 24 volts AC. This constant trickle charge keeps the internal buffer battery warm and fully charged year-round, while enabling continuous event buffering—meaning the camera records a few seconds *before* motion is triggered. Before buying a hardwired unit, locate your mechanical doorbell chime and measure the transformer output using a basic multimeter. Many older homes feature 10VA transformers that cannot handle the power draw of modern HD video doorbells, resulting in random reboots, lost Wi-Fi connections, and humming mechanical chimes. Upgrading to a 16VAC, 30VA transformer costs about fifteen dollars and takes ten minutes, but it is a mandatory step for stable operation.',
+        ],
+        list: [
+          'Battery units require manual recharging, especially in winter climates below freezing.',
+          'Hardwired installations demand a verified 16V-24V AC transformer rated at least 30VA.',
+          'Continuous recording and pre-roll buffering are almost exclusively reserved for hardwired models.',
+        ],
+      },
+      {
+        heading: "Resolution and Field of View: Seeing Packages and People",
+        paragraphs: [
+          'Manufacturers love pushing 2K and 4K resolution specs, but optical physics matters more than pixel count. A wide-angle lens with a 180-degree horizontal and vertical field of view is essential if your front door sits on a raised porch or has a deep stoop. Narrower lenses (around 130 degrees) create a massive blind spot directly below the doorbell, leaving packages sitting on your top step completely invisible to the camera sensor. If a delivery driver drops a box right against your door frame, a narrow lens captures only their chest and head as they walk away.',
+          'Aspect ratio is another critical field metric. Traditional 16:9 widescreen sensors excel at capturing wide suburban yards, but they waste pixels on the sky and your porch overhang. Vertical 1:1 or 4:3 aspect ratios frame the entire doorway, showing visitors from head to toe alongside any packages resting on the ground. When evaluating high resolutions like 2K or 4K, remember that higher pixel density requires robust Wi-Fi bandwidth. If your router sits forty feet away through brick or lath-and-plaster walls, a high-bitrate 4K stream will suffer from packet loss, lagging notifications, and dropped live feeds.',
+        ],
+        list: [
+          'Prioritize a vertical field of view (1:1 or 4:3) to spot packages placed directly against the door.',
+          'Wider 180-degree horizontal lenses cover wide porches but can introduce fisheye lens distortion.',
+          'High-resolution 4K streams demand strong Wi-Fi signal strength at the exterior wall.',
+        ],
+      },
+      {
+        heading: "The Subscription Trap: Ongoing Costs vs. Local Storage",
+        paragraphs: [
+          'The upfront hardware cost of a video doorbell is only half the financial commitment. Major brands rely on recurring subscription models to unlock essential features. Without a monthly fee ranging from three to ten dollars per device, most cloud-dependent doorbells restrict you to live viewing and real-time push notifications. If your phone is on silent, or you are in a meeting, and someone walks off with your delivery, you will miss the event entirely unless you pay for cloud history storage. Subscriptions also unlock smart alerts like person, vehicle, and animal recognition, which filter out false triggers from swaying tree branches or stray cats.',
+          'If you want to avoid recurring monthly bills, look for brands offering local storage via an internal MicroSD card, a Network Video Recorder (NVR), or a base station plugged into your indoor router. Local storage keeps your video data on your property, eliminating cloud privacy concerns and recurring fees. The trade-off is physical security: if a thief rips the doorbell off the wall, they take your local footage with them unless the unit instantly uploads clips to an encrypted off-site server or local base station hidden inside your house.',
+        ],
+        list: [
+          'Cloud subscriptions cost $3 to $10 monthly per camera for video history and smart detection.',
+          'Local storage (MicroSD/Base Station) avoids monthly fees but risks data loss if the device is stolen.',
+          'Advanced features like package zones and facial recognition often require active cloud plans.',
+        ],
+      },
+      {
+        heading: "Chime Compatibility and Audio Integration",
+        paragraphs: [
+          'One of the most common service calls involves homeowners who install a video doorbell and discover their indoor mechanical chime no longer works or constantly buzzes loudly. Video doorbells draw a tiny amount of electrical current through the existing doorbell circuit to stay powered. This continuous trickle can trick mechanical chimes—the traditional two-tone ding-dong boxes with physical metal bars—into vibrating constantly, which eventually burns out the internal solenoid coil.',
+          'To prevent this, most hardwired video doorbells include a small bypass module (often called a power kit) that must be wired directly across the terminals inside your mechanical chime box. This module safely routes the trickle current around the chime until the doorbell button is pressed, which then completes the circuit and triggers the physical striker. If you use a digital chime (which plays an electronic melody rather than a mechanical strike), compatibility is even stricter; many video doorbells simply will not work with digital chimes without specific adapter kits. Alternatively, many modern users bypass existing chimes entirely, opting instead for wireless plug-in audio repeaters or smart speakers like Amazon Echo or Google Nest devices placed around the home.',
+        ],
+        list: [
+          'Mechanical chimes require a power kit / bypass module installed inside the chime housing.',
+          'Digital electronic chimes often require specific brand-matched adapter kits or complete bypass.',
+          'Smart speakers provide reliable wireless chime alerts without messing with legacy home wiring.',
+        ],
+      },
+      {
+        heading: "When to Call a Professional Installer",
+        paragraphs: [
+          'While video doorbells are marketed as simple DIY plug-and-play gadgets, older North American housing stock presents unique electrical challenges. If your home was built before 1970, your doorbell wiring may consist of brittle cloth-wrapped copper, unpowered doorbell buttons that operate on old bell wire without a functional transformer, or no low-voltage wiring at all. Tracing dead wires through finished walls or drilling through exterior brick and thick insulation requires specialized long-bit masonry tools and cable-fishing techniques that go beyond standard household toolkits.',
+          'Hiring a low-voltage technician or security contractor typically costs between 150 and 300 dollars for a clean installation. Professionals carry industrial masonry drills, test for correct transformer voltage loads, properly weather-seal exterior mounting brackets with silicone to prevent water intrusion down your siding, and integrate the system smoothly into your existing network. If you lack a drill, dislike working with electricity, or face complex brick exterior surfaces, paying for professional setup prevents damaged siding and frustrating troubleshooting hours.',
+        ],
+        list: [
+          'Homes lacking existing doorbell wiring require professional low-voltage cable fishing.',
+          'Drilling through stone, brick, or stucco requires specialized hammer drills and masonry bits.',
+          'A professional install ensures correct transformer voltage and proper weather-sealing.',
+        ],
+      },
+    ],
+    relatedSlugs: [
+      'how-to-choose-security-cameras-2026',
+      'camera-placement-mistakes',
+      'wifi-for-security-cameras',
+    ],
+  },
 ]
 
 export function getPostBySlug(slug: string): BlogPost | undefined {
