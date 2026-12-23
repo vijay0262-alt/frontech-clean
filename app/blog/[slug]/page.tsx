@@ -14,6 +14,19 @@ const PHONE_HREF = 'tel:+18449667866'
 const slugify = (s: string) =>
   s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '')
 
+const renderInlineLinks = (text: string) =>
+  text.split(/(\[[^\]]+\]\([^)]+\))/g).map((part, index) => {
+    const match = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/)
+    if (!match) return part
+
+    const [, label, href] = match
+    const className = 'font-semibold text-[#0066cc] underline decoration-[#9cc8ff] underline-offset-4 transition-colors hover:text-[#004c99]'
+    if (href.startsWith('/')) {
+      return <Link key={index} href={href} className={className}>{label}</Link>
+    }
+    return <a key={index} href={href} className={className} target="_blank" rel="noopener noreferrer">{label}</a>
+  })
+
 export function generateStaticParams() {
   return blogPosts.map((post) => ({ slug: post.slug }))
 }
@@ -132,14 +145,14 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                     {section.heading}
                   </h2>
                   {section.paragraphs.map((p, j) => (
-                    <p key={j} className={`mb-5 text-[1.05rem] leading-[1.8] text-[#374151]${i === 0 && j === 0 ? ' drop-cap' : ''}`}>{p}</p>
+                    <p key={j} className={`mb-5 text-[1.05rem] leading-[1.8] text-[#374151]${i === 0 && j === 0 ? ' drop-cap' : ''}`}>{renderInlineLinks(p)}</p>
                   ))}
                   {section.list && (
                     <ul className="mb-5 space-y-2.5 rounded-2xl border border-[#dbe7fb] bg-[#f0f4ff] p-6">
                       {section.list.map((item, k) => (
                         <li key={k} className="flex items-start gap-3 text-[15px] leading-relaxed text-[#374151]">
                           <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#0066cc]" />
-                          {item}
+                          {renderInlineLinks(item)}
                         </li>
                       ))}
                     </ul>
