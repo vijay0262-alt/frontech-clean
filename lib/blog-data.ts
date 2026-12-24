@@ -19,6 +19,108 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'security-camera-night-vision-explained',
+    title: 'Security Camera Night Vision Explained: IR vs Color After Dark',
+    excerpt: 'The expensive camera was not the problem. The white wall beside it was. A field guide to infrared, color night vision, range claims, glare, and buying for real darkness.',
+    description: 'Security camera night vision explained: infrared vs color night vision, real range limits, lux and sensor specs, glare fixes, and what to buy for your yard.',
+    date: '2026-12-24',
+    readTime: '10 min read',
+    category: 'Buying Guide',
+    image: {
+      src: '/img/blog/security-camera-night-vision-explained.jpg',
+      alt: 'An outdoor security camera glowing softly while watching a dark residential driveway at night',
+    },
+    sections: [
+      {
+        heading: 'The Gray Ghost in the Driveway',
+        paragraphs: [
+          'The video landed in my inbox at 6:12 in the morning with a caption nobody wants to type: “Someone was in the driveway, but the camera missed him.” Except the camera had not missed him. When I opened the clip, there he was — a pale, smeared shape crossing between two cars. No face. No jacket color. No license plate. Just a gray ghost moving through black-and-white fog. It was the clearest security camera night vision failure I had seen all month.',
+          'The homeowner had bought a well-reviewed camera, mounted it high enough to feel safe from tampering, and checked the picture once during the day. At night, infrared light bounced off a white downspout less than a foot from the lens. The camera exposed for that bright reflection, everything farther away went muddy, and expensive hardware became a very obedient witness with terrible eyesight.',
+          'That is what product pages flatten into one cheerful number: 25 feet, 100 feet, color, enhanced, smart. Night video is not one feature. It is a negotiation between infrared illumination, sensor size, lens aperture, mounting position, ambient light, and the surfaces around your home. Understand those pieces and you can predict a camera’s behavior before drilling the first hole.',
+        ],
+      },
+      {
+        heading: 'How Security Camera Night Vision Actually Works',
+        paragraphs: [
+          'Most security cameras do not amplify darkness the way people imagine. They use small infrared LEDs to light the scene with energy humans mostly cannot see. During daylight, an IR-cut filter sits in front of the sensor so colors look normal. When light falls, the camera moves that filter aside, becomes more sensitive to near-infrared light, abandons meaningful color information, and shows the scene in black and white.',
+          'Axis describes the near-infrared range used for video as roughly 700 to 1,100 nanometers — just beyond visible light. Camera sensors can detect it, but infrared response does not map cleanly to red, green, and blue pixels. That is why a navy hoodie can look pale gray and a dark car can look oddly bright. Infrared reflectance depends on material and texture, not the color your eyes would see.',
+          'This also means “night vision range” is really illumination range. The camera is not reaching out and touching an object 100 feet away. Its LEDs throw invisible light into the scene, then the sensor measures what comes back. Dark clothing, fog, rain, distance, wide lenses, and dirty glass all reduce the return. A spec sheet cannot know any of that about your house.',
+        ],
+      },
+      {
+        heading: 'Infrared vs Color Night Vision vs Low-Light Sensors',
+        paragraphs: [
+          'Three approaches dominate the market, and they solve different problems. Standard infrared night vision is the quiet workhorse. It produces monochrome footage, uses little visible light, and works well when you do not want a spotlight blasting the yard every time a raccoon passes. Its weakness is evidence detail: you may see movement clearly without learning the color of a vehicle, jacket, or package.',
+          'Color night vision usually means the camera turns on a white spotlight and records visible-light color. Arlo’s current Pro and Essential models pair color night vision with an integrated spotlight while still listing dual 850 nm infrared LEDs and up to 25 feet of IR range. Reolink’s RLC-843A offers always-on color, motion-triggered color, or black-and-white infrared. That flexibility matters because no single mode fits every location.',
+          'The third approach is genuine low-light sensitivity. Better sensors, wider apertures, and careful image processing let some cameras remain in color using tiny amounts of ambient light. Hikvision advertises 0.0005 lux sensitivity with an F1.0 aperture on certain ColorVu models; Axis says Lightfinder can retain color down to 0.02 lux. Those are controlled manufacturer figures, not backyard promises, but they prove the point: strong night color is optics and sensor design, not just a brighter LED.',
+        ],
+      },
+      {
+        heading: 'Why the Advertised Range Rarely Matches Your Yard',
+        paragraphs: [
+          'Official specifications show why comparisons are tricky. Google lists up to 15 feet of infrared illumination for its wired indoor Nest Cam and up to 20 feet for the outdoor model. Arlo lists up to 25 feet for several wire-free cameras. Reolink and Ubiquiti publish 30 meters — about 98 feet — for certain wired outdoor models. Tempting as it is to treat those numbers as a league table, they are not measuring the same job.',
+          'A battery camera protects its battery, so illumination power and recording behavior stay conservative. A wired camera can feed stronger LEDs continuously. A narrow lens concentrates light into a smaller field of view, while a wide lens spreads pixels and illumination across more area. Manufacturers may also measure whether something is visible, not whether you can identify a face later.',
+          'Then your property adds physics. Brick, wet asphalt, fog, insects, and spider webs all treat infrared differently. I care less about printed range than useful range at the mounting point. A clean face at 18 feet beats a “100-foot” camera that lights a nearby wall and leaves the driveway black.',
+        ],
+      },
+      {
+        heading: 'When Color Night Vision Is Worth Paying For',
+        paragraphs: [
+          'Color is not cosmetic. It can be the difference between “a person in clothing” and “a person in a red jacket carrying a tan package.” For a small business, it can mean knowing whether the vehicle behind the building was dark blue or black. If the camera watches a door, driveway, cashier approach, or defined chokepoint, color detail often has genuine investigative value.',
+          'White light also deters. A spotlight snapping on when someone enters the side yard tells that person they have been seen. It helps legitimate visitors walk safely around steps, ice, tools, or a dark commercial entrance. Axis makes the same distinction in its lighting material: visible light can improve both the scene for people and the forensic quality of the video.',
+          'The downside is that somebody has to live with that light. Motion-triggered spotlights can drain batteries faster, wake household members, annoy neighbors, or fire every time the cat patrols. Use full-time color where the light is useful anyway — an entry, shop doorway, or walkway. Quiet perimeter coverage is often better served by motion-triggered color or discreet IR.',
+        ],
+      },
+      {
+        heading: 'The Specs That Matter More Than the Marketing',
+        paragraphs: [
+          'Start with the sensor and lens, not the adjectives. A larger sensor can collect more light. A lower f-number means a wider aperture, so an F1.0 lens admits substantially more light than an F1.6 lens. Lux ratings try to describe how little illumination a camera needs, but test methods are not consistent across brands. Treat tiny lux numbers as directional evidence rather than a universal scorecard.',
+          'Next, look at infrared wavelength. Many mainstream cameras use 850 nm LEDs because they provide strong effective illumination, though the LED can show a faint red glow. The 940-950 nm range is more covert to human eyes but generally needs more power for similar illumination. For most homes the faint glow is harmless; for a camera you do not want obvious at night, it may matter.',
+          'Resolution still matters, but not in isolation. A sharp 2K image with good exposure can identify more than a smeared 4K image. Look for HDR or wide dynamic range if deep shadow mixes with porch lights or headlights, and do not ignore bitrate or compression. If you are comparing hardware, our guide to [choosing security cameras for your home](/blog/how-to-choose-security-cameras-2026) explains how resolution, field of view, and storage fit the same decision.',
+        ],
+      },
+      {
+        heading: 'Why Night Footage Turns White, Foggy, or Useless',
+        paragraphs: [
+          'The most common failure is close-range infrared reflection. The camera sits beside a wall, soffit, downspout, shelf, or window frame. IR light hits that nearby surface, floods back into the lens, and the exposure system protects the bright area by darkening everything else. Ring recommends angled corner kits for some doorbells for exactly this reason. The fix is often a small aiming change, a spacer, or a mount that moves the lens away from the surface — not a new camera.',
+          'Glass is even less forgiving. Infrared reflects from windows, so a camera staring through a pane can look acceptable in daylight and almost blind after dark. Some indoor cameras let you disable infrared for window use, but then you need outdoor lighting or color night vision. An indoor camera behind glass is a compromise, not a substitute for weatherproof outdoor equipment.',
+          'Backlight is the quieter killer. A porch lamp beside the lens, sweeping headlights, or one intense spotlight in a dark yard can confuse exposure. Insects and webs make things worse because they sit close enough to catch maximum IR brightness. Many of the blind spots in our [camera placement mistakes guide](/blog/camera-placement-mistakes) appear only after sunset, when reflections and contrast change the entire image.',
+        ],
+      },
+      {
+        heading: 'How to Position and Test Cameras After Dark',
+        paragraphs: [
+          'Ring’s outdoor-camera guidance is a sensible baseline: roughly 2.5 to 3 meters high — about 8 to 10 feet — with a modest downward tilt. Higher is not automatically better. Mount too high and you record hats and shoulders. Mount too close to a wall or deep in a corner and you create the reflection problem. The right height captures faces where someone actually approaches.',
+          'Then test under honest conditions. Do not judge a camera at 7 p.m. when the sky is still blue. Check it at full darkness with the porch light on and off. Have someone walk toward the camera, across it, and away from it, pausing at the door, car door, gate, or other identification point. If the recording only proves that “a human-shaped object existed,” move the camera or add light before you need that footage.',
+          'Small lighting changes often outperform camera upgrades. A shielded, downward-facing LED near a side gate can produce better color evidence than an expensive camera fighting total darkness. Keep the light out of the lens axis and test which mode the camera chooses. During a [professional security camera installation](/services/security-camera-installation), this after-dark aiming pass is part of the job because daytime screenshots hide nearly every mistake that matters.',
+        ],
+      },
+      {
+        heading: 'What I Would Choose for Different Properties',
+        paragraphs: [
+          'For a front door or small porch, I favor restrained infrared and accurate close-range exposure. You do not need 100 feet of range. You need a face at 6 to 12 feet, controlled highlights from the porch light, and an angle that does not bounce IR off the frame. If package or clothing color matters, motion-triggered white light can help, but I would not leave a spotlight blazing all night in a dense neighborhood.',
+          'For driveways and side yards, color night vision becomes more valuable because vehicles, clothing, and direction of travel matter. Wired power makes the feature practical. Ubiquiti’s G6 Bullet is listed at $199 in the company’s US store and advertises 30-meter IR night vision; Reolink’s RLC-843A is listed at $294.99 in the US store and combines 30-meter IR with 400-lumen spotlights and five-times optical zoom. They are not interchangeable — one is a fixed bullet, the other a vandal-resistant zoom camera — but both show why wired cameras dominate serious nighttime coverage.',
+          'For a dark commercial perimeter, detached garage, or rural edge, design lighting and camera positions together rather than chasing a miracle specification. Sometimes that means a low-light camera using ambient light. Sometimes it means infrared plus discreet white light at the entrance. Sometimes the honest answer is a narrower lens, because identification at 60 feet beats a beautiful wide view of nothing useful. Wireless can still be right where cabling is impossible, and our [wired versus wireless camera comparison](/blog/wired-vs-wireless-security-cameras) covers that trade-off. Just do not ask one battery camera to perform like powered lighting infrastructure.',
+          'The principle is simple: good night vision is not seeing farther; it is seeing usefully. Decide what evidence you need — a face, a plate, movement, or safe light — then test for that job after sunset. The best systems are boring: they produce a recognizable face every night because someone checked the scene instead of trusting the daytime picture.',
+        ],
+      },
+      {
+        heading: 'FAQ: Security Camera Night Vision',
+        paragraphs: [
+          'These are the questions customers ask after seeing the difference between a daytime demo and the footage that matters at 2 a.m.',
+        ],
+        list: [
+          'Is color night vision better than infrared? It is better for colors and deterrence, but infrared is more discreet and easier on batteries and neighbors. Choose by location.',
+          'Why does my night video look white or foggy? Usually infrared is reflecting from a wall, window, shelf, web, or dirty lens. Re-aim and clean before replacing hardware.',
+          'Can a security camera see through a window at night? Not well with infrared enabled; it reflects off glass. Use exterior lighting, color night vision, or an outdoor camera.',
+          'How far can security cameras see at night? Consumer models often publish 15 to 25 feet; some wired outdoor models claim 30 meters. Useful identification distance is usually shorter.',
+          'Does higher resolution improve night vision? Only up to a point. Sensor size, aperture, lighting, bitrate, and lens quality matter as much as megapixels; good 2K can beat noisy 4K.',
+        ],
+      },
+    ],
+    relatedSlugs: ['how-to-choose-security-cameras-2026', 'camera-placement-mistakes', 'wired-vs-wireless-security-cameras'],
+  },
+  {
     slug: 'poe-security-cameras-explained',
     title: 'PoE Security Cameras Explained: Costs, Cabling, and When They\'re Worth It',
     excerpt: 'One cable for power and video sounds simple. The honest version includes power budgets, solid-copper cable, recorder placement, and a few jobs where PoE is absolutely the wrong tool.',
