@@ -19,6 +19,106 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'poe-security-cameras-explained',
+    title: 'PoE Security Cameras Explained: Costs, Cabling, and When They\'re Worth It',
+    excerpt: 'One cable for power and video sounds simple. The honest version includes power budgets, solid-copper cable, recorder placement, and a few jobs where PoE is absolutely the wrong tool.',
+    description: 'PoE security cameras explained by an installer: how Power over Ethernet works, real 2026 equipment costs, cabling mistakes, power budgets, and when wired cameras beat wireless.',
+    date: '2026-12-24',
+    readTime: '10 min read',
+    category: 'Buying Guide',
+    image: {
+      src: '/img/blog/poe-security-cameras-explained.jpg',
+      alt: 'A compact black security camera mounted beneath white eaves with blue Ethernet cable entering the wall',
+    },
+    sections: [
+      {
+        heading: 'The Camera That Kept Dying at Dusk',
+        paragraphs: [
+          'A few months ago I was asked to rescue a camera system that had developed a strange habit. Every evening, right around sunset, the same backyard camera disappeared from the app. It came back the next morning like nothing happened. The homeowner had already replaced the camera once, rebooted the router more times than he could count, and was ready to blame the brand.',
+          'This was supposed to be the simple promise of PoE security cameras: one cable, reliable power, no wireless drama. Instead, the culprit was a cheap copper-clad aluminum cable someone had run through the attic. During the day the camera scraped by. At dusk its infrared LEDs switched on, power demand rose, voltage drop over the skinny cable worsened, and the camera shut down. One proper solid-copper cable later, the problem vanished.',
+          'That is why PoE security cameras deserve a real explanation rather than the usual one-line promise about a single cable. Power over Ethernet is excellent technology. I recommend it constantly. But it is not magic, and understanding a few unglamorous details will tell you whether it is the right backbone for your home or business before you start drilling holes.',
+        ],
+      },
+      {
+        heading: 'What PoE Security Cameras Actually Are',
+        paragraphs: [
+          'PoE stands for Power over Ethernet. A PoE security camera receives electrical power and sends video data through the same network cable. There\'s no camera-side power adapter, no outlet in the soffit, and no battery to remember. One cable leaves the recorder or network switch, travels through the building, and does both jobs at the camera end.',
+          'The power has to come from somewhere, of course. In most homes it comes from an NVR — a network video recorder — with PoE ports built into the back. Each camera plugs straight into the recorder. In larger or more flexible systems, the cameras plug into a PoE network switch, and the recorder lives elsewhere on the same network. Both designs are normal. The recorder-direct layout is simpler; the switch layout is cleaner across larger properties or existing structured cabling.',
+          'This is different from a so-called wireless camera in an important way. Wireless usually describes how video travels, not how the camera is powered. Many wireless cameras still need a power cord. PoE is the opposite deal: you accept one physical cable, and in return the camera gets dependable power plus a wired network connection. If you\'re still deciding between those broader approaches, our [wired versus wireless camera comparison](/blog/wired-vs-wireless-security-cameras) walks through the ownership trade-offs.',
+        ],
+      },
+      {
+        heading: 'Why Installers Trust PoE for Permanent Systems',
+        paragraphs: [
+          'The biggest reason is boring reliability. A wired camera doesn\'t care how crowded your Wi-Fi gets at 8 p.m., whether a mesh node decides to hop channels, or whether the signal has to pass through brick, foil-backed insulation, or a metal garage door. It has its own path back to the recorder. That stability is especially valuable for continuous recording, because the camera isn\'t waking up, negotiating wireless connectivity, and hoping it catches the important part of an event.',
+          'Centralized power is the second reason. If the recorder or switch sits on a small battery backup, every connected camera can keep running through a short power outage. Try doing that cleanly with six plug-in adapters scattered across exterior walls. It\'s possible, but it usually turns into a mess of wall warts, extension leads, and inaccessible outlets. With PoE, power protection lives in one place.',
+          'The third reason is serviceability. When a camera goes offline, I know where to look: the camera, the cable, the termination, or the port. I don\'t have to diagnose a neighbor\'s new router, a cloud account problem, and a weak battery before reaching the physical layer. Security equipment should be predictable. PoE is predictable in a way consumer wireless gear often isn\'t.',
+        ],
+      },
+      {
+        heading: 'The Real Cost of PoE Security Cameras in 2026',
+        paragraphs: [
+          'Let\'s put real numbers on the table. Ubiquiti\'s G6 Bullet — a 4K PoE camera — is listed in the company\'s US store at $199 before surcharges, while the UniFi Network Video Recorder is listed at $299 before you add hard drives. Lorex\'s current Connect U Series bundle with four 4K PoE turret cameras, an eight-channel recorder, and a 2TB drive is listed at $789.99. Those are different ecosystems, but they show the realistic range: roughly $600 to $900 for a mainstream four-camera local-recording setup before installation, cable, and accessories.',
+          'Professional labor depends on how difficult the cable paths are. Across the jobs we price, simple first-floor mounts cost far less than second-story brick work with long attic runs, which is why our [2026 installation cost guide](/blog/security-camera-installation-cost-2026) gives a range instead of a fantasy flat fee. For a permanent wired system, the labor is often the part people underestimate. The camera may be a $150 or $200 device. Making its cable invisible, weather-sealed, and serviceable is the craft.',
+          'The good news is what doesn\'t appear later: a mandatory recording subscription for every camera. Most PoE systems are built around local recording, so the ongoing cost is usually electricity, occasional maintenance, and eventual hard-drive replacement rather than a monthly bill that grows as you add cameras. That doesn\'t make cloud storage bad — off-site backup has real value — but the long-term math is different. We compare those two recording models in detail in our [cloud storage versus NVR guide](/blog/security-camera-cloud-storage-vs-nvr).',
+        ],
+      },
+      {
+        heading: 'The Cable Run Is the Job',
+        paragraphs: [
+          'People shop for cameras and treat cable as an accessory. In practice, the cable run is the installation. A neat job considers where the recorder will live, how the cable enters the wall, whether the attic is reachable, how much slack should remain for future service, where drip loops belong, and how every exterior penetration is sealed. A sloppy job leaves UV-cooked cable clipped along siding and water finding its way into places water should never visit.',
+          'Use solid copper Ethernet cable, not copper-clad aluminum. CCA cable is cheaper because the conductor is aluminum with a thin copper coating, but aluminum has higher resistance and doesn\'t meet the copper-conductor requirements behind normal North American communications-cable standards. In plain English: it can waste voltage as heat, behave badly on long runs, corrode at terminations, and make cameras reboot under load. Fluke Networks and the Copper Development Association have both warned about non-compliant CCA being sold as category cable. This is one place where saving forty dollars can create years of intermittent misery.',
+          'For most fixed cameras, quality Cat5e or Cat6 solid copper is suitable. I care less about the category printed in giant letters than the jacket rating, conductor material, and where the cable is going. Outdoor-exposed runs need appropriate outdoor-rated cable. Runs through finished walls need the correct building cable type. And every termination deserves strain relief rather than a connector hanging off the camera lead like a fragile tail. A [properly planned camera installation](/services/security-camera-installation) is mostly a cabling project with cameras at the ends.',
+        ],
+      },
+      {
+        heading: 'Power Budgets, Distance, and Other Specs That Matter',
+        paragraphs: [
+          'Here\'s the detail most buying guides skip: not every PoE port supplies the same amount of power. Standard IEEE 802.3af PoE can supply up to 15.4 watts from the port, with about 12.95 watts guaranteed at the device after cable loss. PoE+, or 802.3at, supplies up to 30 watts. That becomes practical when a camera\'s infrared lights, heater, motorized zoom, or pan-tilt mechanism needs more power than a basic fixed camera.',
+          'A mainstream fixed camera often fits comfortably inside the basic standard. Reolink\'s RLC-810A, for example, is specified for 802.3af PoE and under 12 watts on DC power; Ubiquiti\'s G6 Bullet lists a maximum consumption of 9.9 watts. Bigger specialty cameras can require PoE+ or more. If you buy a PTZ camera and feed it from a bargain injector designed only for basic PoE, it may boot but fail when the motors move. That\'s not a defective camera. It\'s an undersized power source.',
+          'Distance has a hard rule too. Standard Ethernet is designed around a maximum channel length of 100 meters, or about 328 feet, and that includes patch cords. You can buy extenders for longer runs, but don\'t design around hope. Also watch total switch budget: a switch might offer eight PoE ports yet not enough total wattage to power eight demanding devices at once. When we design larger systems, we calculate both per-port power and total power before choosing the switch.',
+        ],
+      },
+      {
+        heading: 'Where PoE Is the Wrong Answer',
+        paragraphs: [
+          'I like PoE, but I don\'t recommend it everywhere. Renters who can\'t drill or fish cable should usually choose a less invasive setup. A single video doorbell doesn\'t justify recorder infrastructure by itself. Temporary construction coverage may be better served by a cellular camera. And if the only place you need a camera is a detached structure with no practical cable path, forcing a wired design can become absurdly expensive compared with a point-to-point wireless bridge or a local camera inside that building.',
+          'There\'s also a compatibility trap. Some recorder kits expect the manufacturer\'s own cameras and make third-party integration awkward even when everything technically uses IP networking. Some cameras advertise ONVIF support, a standard meant to improve interoperability, but advanced features can still work best inside the same brand ecosystem. Before mixing equipment, verify exactly which recording, detection, audio, and firmware-update features survive the combination. The word compatible sometimes means you\'ll get a basic video stream and lose the features that made you want the camera.',
+          'Finally, remember that local recording creates physical responsibility. The recorder becomes the evidence box. It shouldn\'t sit in plain sight beneath a television where an intruder can unplug it and carry it away. Put it somewhere ventilated, secure, and preferably protected by a battery backup. PoE cameras are excellent witnesses, but their testimony is only as safe as the recorder storing it.',
+        ],
+      },
+      {
+        heading: 'How I Decide Whether PoE Is Worth It',
+        paragraphs: [
+          'My decision usually starts with permanence. If you own the property, expect to keep the system for five years or more, and want three or four meaningful camera positions, PoE moves to the front of the line quickly. It makes even more sense when you care about continuous recording, have a business insurance requirement, need cameras beyond reliable Wi-Fi, or don\'t want another battery routine in your life.',
+          'Camera count matters because complexity doesn\'t scale linearly. One wireless camera can be easy. Six wireless cameras mean six batteries or power adapters, six network-dependent devices, and often a subscription tier chosen around the full count. Six PoE cameras mean more work on installation day, yes, but then the system settles into a quieter life. The best compliment a security system can earn is that nobody thinks about it for months.',
+          'I also ask who will maintain it. If you travel constantly, manage a small shop, or simply know you won\'t climb a ladder to recharge batteries, wired power is a kindness to your future self. If you enjoy tinkering, live in a rental, or only need temporary coverage, don\'t let an installer talk you into infrastructure you don\'t need. Good security design is honest about the owner\'s habits, not just the property layout.',
+        ],
+      },
+      {
+        heading: 'FAQ: PoE Security Cameras',
+        paragraphs: [
+          'These are the questions that come up once people understand the basic one-cable idea and start planning a real system.',
+        ],
+        list: [
+          'Do PoE cameras need internet? No. They can record locally to an NVR without internet. Internet is only needed for remote viewing, cloud features, and some firmware updates.',
+          'Can I use existing Ethernet wiring in my house? Often yes, if it is solid copper, in good condition, properly terminated, and long enough to reach the recorder or switch. A cable test is essential before trusting old wiring.',
+          'Is PoE better than Wi-Fi? For permanent multi-camera systems, usually yes because power and connectivity are more stable. Wi-Fi can still be the practical choice for rentals, temporary setups, or one-off camera positions.',
+          'How far can a PoE camera cable run? Standard Ethernet supports up to 100 meters, or about 328 feet, including patch leads. Longer distances need extenders, fiber conversion, or a different design.',
+          'Do all PoE cameras work with all NVRs? No. Check the exact compatibility list and feature support. Basic video may work across brands while smart detection, audio, or camera settings remain locked to the original ecosystem.',
+        ],
+      },
+      {
+        heading: 'The Bottom Line',
+        paragraphs: [
+          'PoE security cameras are worth it when permanence, reliability, and continuous evidence matter more than avoiding cable. They\'re the systems I trust for most owned homes with several camera positions and for most small businesses that need footage to be there after the fact. They cost more effort on day one because the cabling is real construction work, not an afterthought.',
+          'But the cable is also the point. Done properly, it removes the fragile parts — weak Wi-Fi, dead batteries, scattered power adapters — and replaces them with a system that\'s almost dull in its consistency. That\'s what security equipment should be. Not flashy. Just there, recording, every time you need it.',
+        ],
+      },
+    ],
+    relatedSlugs: ['wired-vs-wireless-security-cameras', 'security-camera-cloud-storage-vs-nvr', 'security-camera-installation-cost-2026'],
+  },
+  {
     slug: 'security-camera-cloud-storage-vs-nvr',
     title: 'Security Camera Cloud Storage vs NVR: The Real 5-Year Cost',
     excerpt: 'Cloud subscriptions feel cheap until you multiply them by five years. NVRs feel expensive until you price the subscriptions they replace. Here\'s the honest math.',
