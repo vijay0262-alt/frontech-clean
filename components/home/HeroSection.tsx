@@ -17,23 +17,23 @@ export default function HeroSection() {
           {/* Left column — copy + CTAs */}
           <div className="max-w-3xl xl:max-w-none">
             {/* Badge */}
-            <div className="inline-flex items-center gap-2 bg-blue-50 border border-blue-200 rounded-full px-3 py-1.5 mb-5 sm:mb-6 fade-up">
+            <div className="inline-flex items-center gap-2 bg-blue-50 border border-blue-200 rounded-full px-3 py-1 mb-4 sm:mb-5 fade-up">
               <ShieldCheck size={13} className="text-[#0066cc] shrink-0" />
               <span className="text-[#0066cc] text-[11px] sm:text-xs font-bold tracking-wider uppercase">Certified Smart Home Security Experts</span>
             </div>
 
-            <h1 className="text-3xl sm:text-5xl lg:text-6xl text-[#1a1a1a] leading-tight mb-4 sm:mb-5 font-serif font-black text-balance fade-up-1">
+            <h1 className="text-3xl sm:text-4xl lg:text-5xl text-[#1a1a1a] leading-tight mb-3 sm:mb-4 font-serif font-black text-balance fade-up-1">
               Professional Security Camera &amp;{' '}
               <span className="text-[#0066cc]">Smart Doorbell</span>{' '}
               Installation
             </h1>
 
-            <p className="text-base sm:text-lg text-[#4a4a4a] leading-relaxed mb-6 sm:mb-8 max-w-2xl fade-up-2">
+            <p className="text-sm sm:text-base text-[#4a4a4a] leading-relaxed mb-5 sm:mb-6 max-w-2xl fade-up-2">
               Expert installation, setup &amp; fast service for all security camera systems and smart doorbells. Serving homes across the USA &amp; Canada.
             </p>
 
             {/* Key benefits */}
-            <div className="flex flex-wrap gap-2 sm:gap-3 mb-7 sm:mb-9 fade-up-3">
+            <div className="flex flex-wrap gap-2 sm:gap-2.5 mb-5 sm:mb-7 fade-up-3">
               {['Same-Day Service', 'All Major Brands', 'Full App Setup', '100% Satisfaction'].map((b) => (
                 <span key={b} className="flex items-center gap-1.5 text-xs sm:text-sm text-[#1a1a1a] bg-[#22c55e]/60 border border-[#22c55e] rounded-full px-3 py-1">
                   <CheckCircle2 size={12} className="text-[#22c55e] shrink-0" />
@@ -43,10 +43,10 @@ export default function HeroSection() {
             </div>
 
             {/* CTA buttons */}
-            <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 mb-8 sm:mb-10 fade-up-4">
+            <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 mb-6 sm:mb-7 fade-up-4">
               <a
                 href="tel:+18449667866"
-                className="relative flex items-center justify-center gap-2 sm:gap-3 bg-[#0066cc] hover:bg-[#0052a3] text-white font-bold text-lg sm:text-xl px-8 sm:px-10 py-4 sm:py-5 rounded-lg hover:shadow-xl transition-all phone-cta"
+                className="relative flex items-center justify-center gap-2 sm:gap-3 bg-[#0066cc] hover:bg-[#0052a3] text-white font-bold text-base sm:text-lg px-6 sm:px-8 py-3 sm:py-3.5 rounded-lg hover:shadow-xl transition-all phone-cta"
               >
                 <span className="absolute -top-2 -right-2 flex items-center gap-1 bg-[#22c55e] text-white text-[10px] font-bold px-2 py-0.5 rounded-full shadow">
                   <span className="w-1.5 h-1.5 bg-white rounded-full live-dot" />
@@ -57,7 +57,7 @@ export default function HeroSection() {
               </a>
               <Link
                 href="/book"
-                className="flex items-center justify-center gap-2 sm:gap-3 border-2 border-[#0066cc] text-[#0066cc] font-bold text-base sm:text-lg px-8 sm:px-10 py-4 sm:py-5 rounded-lg hover:bg-blue-50 transition-colors"
+                className="flex items-center justify-center gap-2 sm:gap-3 border-2 border-[#0066cc] text-[#0066cc] font-bold text-sm sm:text-base px-6 sm:px-8 py-3 sm:py-3.5 rounded-lg hover:bg-blue-50 transition-colors"
               >
                 <CalendarCheck size={20} />
                 Book Free Consultation
