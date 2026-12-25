@@ -19,6 +19,115 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    "slug": "bullet-vs-dome-vs-turret-cameras",
+    "title": "Bullet vs Dome vs Turret Cameras: What Actually Matters",
+    "excerpt": "The housing shape changes deterrence, tamper resistance, glare, cleaning, and aiming. It does not magically improve the image. An installer breakdown using real specs and prices.",
+    "description": "Compare bullet vs dome vs turret security cameras with real specs, prices, vandal ratings, lens guidance, mounting advice, and installer recommendations.",
+    "date": "2026-12-25",
+    "readTime": "10 min read",
+    "category": "Buying Guide",
+    "image": {
+      "src": "/img/blog/bullet-vs-dome-vs-turret-cameras.jpg",
+      "alt": "Three outdoor security camera styles mounted side by side on a modern building exterior"
+    },
+    "sections": [
+      {
+        "heading": "The Camera Everyone Could See — and Nobody Feared",
+        "paragraphs": [
+          "A shop owner once showed me the exact moment his camera failed him. Not electronically. Physically. A teenager walked up to the glossy black bullet camera beside the rear door, pressed one hand against the wall, and pushed the bracket upward with two fingers. The camera kept recording beautifully — twenty feet of vinyl siding, one hungry spider, and absolutely none of the theft happening below it.",
+          "That is the real bullet vs dome vs turret cameras question. It is not which shape looks most professional in a product photo. It is how the housing behaves after someone touches it, after rain spots dry on it, after infrared light hits the wrong surface, and after you try to aim it at a door instead of the sky. Shape changes all of that. It rarely changes the image sensor inside.",
+          "I have installed all three styles in homes, restaurants, offices, and warehouses. My honest answer is boring in the best way: there is no universal winner. There is a right housing for each mounting point."
+        ]
+      },
+      {
+        "heading": "What the Housing Shape Really Changes",
+        "paragraphs": [
+          "A security camera is optics, electronics, software, and a mounting system wrapped in plastic or metal. The first three determine what the video looks like. The wrapper determines how the camera survives people, weather, cleaning, and installation mistakes. That distinction matters because buyers often shop as if a dome automatically means better quality or a bullet automatically sees farther.",
+          "Axis, one of the largest commercial camera manufacturers, describes the practical split well: domes make the viewing direction harder to read and protect the lens assembly from casual redirection, while bullets are intentionally visible and often suit longer, more directional views. Notice what is missing from that explanation. Neither housing magically improves resolution, color, or night vision.",
+          "In practice, shape affects five things: how obvious the camera is, how easily someone can grab or redirect it, how much glare or infrared reflection you fight, how simple it is to aim, and how annoying maintenance becomes. Those are not small details. They decide whether the camera gives you useful evidence or just a reassuring little object on the wall."
+        ]
+      },
+      {
+        "heading": "Bullet Cameras: Visible Deterrence With a Grab Handle",
+        "paragraphs": [
+          "A bullet camera is the cylindrical style people recognize instantly. That visibility is the point. Mounted above a driveway, gate, fence line, or warehouse dock, it tells anyone approaching that the area is watched. For some properties, especially exterior perimeters, I want that message to be impossible to miss.",
+          "The longer body also gives manufacturers physical room for larger lens assemblies, infrared arrays, sunshades, heaters, or motorized zoom hardware. That does not mean every bullet sees farther. It means the format is convenient for directional surveillance. A bullet aimed down a narrow side yard or across a parking row can make excellent use of a tighter lens.",
+          "The weakness is the part nobody puts in the advertisement: a bullet is easy to understand and easy to grab. Its direction is obvious, and many brackets become a convenient handle. If the mount is within reach, a determined person can twist it, cover it, strike it, or pull at the pigtail. Some models are tougher than others, but the basic shape creates leverage. That is why I rarely install a bullet camera below eight feet unless the location itself is controlled.",
+          "Bullets also collect water spots and spider webs in predictable places. None of this makes them bad. I still specify them constantly. Just mount them high, use the right lens, and treat visibility as a security feature rather than an accident."
+        ]
+      },
+      {
+        "heading": "Dome Cameras: Discreet, Tough, and Sometimes Their Own Worst Enemy",
+        "paragraphs": [
+          "A true dome places the camera behind a curved transparent cover. From below, people often cannot tell exactly where the lens points. In retail stores, offices, schools, and apartment common areas, that ambiguity is useful. Customers feel less as if one lens is following them, while staff know the room is covered.",
+          "Good domes also resist casual abuse better than the other shapes. Look at impact ratings rather than marketing adjectives. Under the IEC 62262 IK system, IK10 means the enclosure has been tested against a 20-joule impact; Axis explains that as a 5 kg mass dropped from 400 mm in the standardized test. Ubiquiti's G6 Dome is rated IK10, while its otherwise similar G6 Bullet and G6 Turret are rated IK04. That is a real difference you can compare.",
+          "But domes have a problem installers talk about and product pages often bury: the clear cover sits between the lens and the world. If it is dusty, scratched, greasy, wet, or poorly seated, image quality suffers. At night, infrared light can reflect inside the cover and produce a white haze or glowing ring. I have fixed more than one supposedly defective dome with nothing more exotic than careful cleaning and a foam gasket seated correctly.",
+          "I like domes most in public indoor spaces, covered entrances, and reachable outdoor positions where tampering is realistic. I do not like them where nobody will clean the cover, or where grease, pollen, or construction dust is constant. A dome can be the toughest option and still produce the softest image if nobody maintains the window it looks through."
+        ]
+      },
+      {
+        "heading": "Turret Cameras: The Compromise That Usually Makes Sense",
+        "paragraphs": [
+          "A turret — sometimes called an eyeball or flat-faced dome — uses a compact ball-and-socket style camera head without the full curved outer dome. It keeps the low-profile look people want under an eave or ceiling, but the lens faces the world directly instead of peering through a separate clear shell.",
+          "That design removes one of the dome's biggest maintenance headaches. There is no outer bubble to haze over, trap dust, or reflect infrared back toward the sensor. Cleaning usually means wiping the exposed lens face, which takes seconds. Because the head rotates inside the base, aiming is also more forgiving after the mount is fixed. With a dome, you sometimes loosen the housing, reposition the inner assembly, close it, check the image, swear quietly, and repeat.",
+          "The trade-off is direction visibility. Anyone can see roughly where a turret points, and the exposed face is easier to touch than a recessed dome lens. Most residential turrets also do not carry the heavy impact ratings of serious vandal-resistant domes. Ubiquiti's G6 Turret, for example, carries the same IK04 rating as the G6 Bullet, not the G6 Dome's IK10.",
+          "For most homes and many small businesses, this is the shape I reach for first. It is neat, easier to service, less visually aggressive than a bullet, and less finicky at night than a traditional dome. Not indestructible. Just practical."
+        ]
+      },
+      {
+        "heading": "The Lens and Sensor Matter More Than the Shape",
+        "paragraphs": [
+          "Here is the detail that makes spec-sheet shopping worthwhile. Ubiquiti's G6 Bullet, G6 Turret, and G6 Dome all use a 1/1.8-inch 8-megapixel sensor, record 4K video, list a 109.9-degree horizontal field of view, and advertise 30 meters of infrared night vision. Three different shapes. Nearly identical core imaging. You are largely choosing mounting style, visibility, and physical protection — not buying three different levels of sharpness.",
+          "The lens changes the scene more than the housing does. TP-Link's lens guidance puts typical horizontal fields of view around 100 to 110 degrees for a 2.8 mm lens, 75 to 95 degrees for 4 mm, and 50 to 57 degrees for 6 mm. Wider is not automatically better. A wide lens covers more area but makes a person forty feet away tiny. A narrower lens sacrifices side coverage so distant detail survives.",
+          "This is why I ask what you need before I ask which shape you like. Broad awareness across a yard, or identification at the gate? A license plate at sixty feet, or a person entering the side passage? A dome with the right lens beats a bullet with the wrong one. A badly positioned turret loses to either.",
+          "Night performance deserves the same skepticism. Infrared range, sensor size, aperture, reflections, and nearby surfaces all affect what you can identify after dark. If night evidence is the priority, pair the housing decision with the details in our [security camera night vision guide](/blog/security-camera-night-vision-explained) rather than trusting a shape to solve it."
+        ]
+      },
+      {
+        "heading": "What Real Prices Tell You",
+        "paragraphs": [
+          "Prices expose the same story. When I checked manufacturer listings in December 2026, Ubiquiti's US store listed the G6 Bullet at $199, the G6 Turret at $199, and the G6 Dome at $279 before checkout surcharges. The first two share the same price because their imaging hardware is broadly comparable; the dome costs more because the heavier vandal-resistant housing is physically harder to build.",
+          "Reolink's US listings showed the 4K RLC-810A bullet at $99.99 and the 4K RLC-820A dome at $84.99. Both advertise 8-megapixel video, PoE power, person and vehicle detection, and up to 100 feet of infrared night vision. Again, the shape does not map neatly to price. Features, zoom, sensors, lighting, build quality, ecosystem, and impact rating move the number more reliably.",
+          "That means the cheap mistake is buying whatever shape seems premium, then discovering the installation does not fit the property. A $279 vandal-resistant dome is wasted if it is mounted twelve feet up behind a spotless soffit where nobody can reach it. A $99 bullet is wasted if a passerby can twist it with one hand. Hardware cost is only one line in the real budget, which is why I encourage owners to think through [the full cost of security camera installation](/blog/security-camera-installation-cost-2026) before choosing a box."
+        ]
+      },
+      {
+        "heading": "How I Choose for Homes and Small Businesses",
+        "paragraphs": [
+          "For a detached suburban home, I usually start with turrets under the eaves and bullets only where visibility or distance matters. A front-door position within reach gets extra care. A driveway view may benefit from a tighter lens. A backyard that needs broad awareness may be better with a wider lens. The camera count and recorder design come before style preferences.",
+          "For a small shop, I think like both an installer and a thief. Entrance doors, cash-wrap areas, stockrooms, and public ceilings often favor domes because they are discreet and harder to redirect. Rear alleys, delivery gates, and fenced perimeters often favor bullets because the visible deterrent has value and the mounting positions are usually higher. Turrets fill the gaps where you need decent coverage without making the building look like a border crossing.",
+          "For warehouses, mixed systems win almost every time. Dome cameras inside public or staff areas. Bullets outside on docks and long fence lines. Turrets under canopies and in transitional spaces. Axis makes the same broad point in its own guidance: most premises benefit from using more than one type rather than forcing a single shape everywhere.",
+          "The installation method matters just as much. A permanent multi-camera system is usually cleaner and more reliable on wired Power over Ethernet, which carries power and data over one cable. If you are weighing that route, our plain-English [PoE security camera breakdown](/blog/poe-security-cameras-explained) explains the cabling and power budgets. And if you would rather have the positions, cable paths, seals, and recorder placement handled correctly the first time, that is exactly what a [professional camera installation](/services/security-camera-installation) is for."
+        ]
+      },
+      {
+        "heading": "FAQ: Bullet vs Dome vs Turret Cameras",
+        "paragraphs": [
+          "These are the questions I hear once people realize how much the shapes overlap."
+        ],
+        "list": [
+          "Are bullet cameras better for long distance? Often, but not because of the cylinder. They commonly use narrower or longer lenses. Check focal length and field of view before assuming extra range.",
+          "Are dome cameras always vandal-proof? No. They may be vandal-resistant, but the exact IK rating matters. A plastic dome without a meaningful impact rating is not magically tough because it is round.",
+          "Is a turret better than a dome at night? Often yes in dusty or reflective installations because there is no outer curved cover to scatter infrared light. Sensor quality and mounting still matter more.",
+          "Which camera shape is best for a front door? Usually a turret or well-rated dome mounted out of easy reach. The right answer depends on whether tampering, discretion, or visible deterrence is the priority.",
+          "Can I mix camera shapes in one system? Absolutely, and most good systems do. Match the shape to each mounting location rather than forcing identical cameras into different jobs."
+        ]
+      },
+      {
+        "heading": "The Bottom Line",
+        "paragraphs": [
+          "Choose a bullet when you want the camera seen, the view is directional, and the mount can sit safely out of reach. Choose a dome when people can reach the camera, discretion matters, and you are willing to maintain the clear cover. Choose a turret when you want the most practical middle ground: compact, easy to aim, easy to clean, and usually easier to live with.",
+          "Then stop shopping by silhouette. Compare lens width, sensor quality, night performance, impact rating, recorder compatibility, and installation cost. The best-looking camera on the wall is not the one that matches the others. It is the one still aimed at the right door six months from now."
+        ]
+      }
+    ],
+    "relatedSlugs": [
+      "poe-security-cameras-explained",
+      "security-camera-night-vision-explained",
+      "security-camera-installation-cost-2026"
+    ]
+  },
+  {
     slug: 'security-camera-night-vision-explained',
     title: 'Security Camera Night Vision Explained: IR vs Color After Dark',
     excerpt: 'The expensive camera was not the problem. The white wall beside it was. A field guide to infrared, color night vision, range claims, glare, and buying for real darkness.',
