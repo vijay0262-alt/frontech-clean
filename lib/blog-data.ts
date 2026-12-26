@@ -19,6 +19,107 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'small-business-security-camera-system-cost',
+    title: 'Small Business Security Camera System Cost in 2026: Real Budgets',
+    excerpt: 'A camera cart total is not a system budget. Real small-business costs include cabling, storage, power protection, expansion room, and the subscriptions that keep charging after installation.',
+    description: 'Real small business security camera system costs in 2026: equipment prices, installation labor, NVR storage, subscriptions, cabling, and realistic budgets for 4, 8, and 16 cameras.',
+    date: '2026-12-26',
+    readTime: '10 min read',
+    category: 'Cost Guide',
+    image: {
+      src: '/img/blog/small-business-security-camera-system-cost.jpg',
+      alt: 'Discreet dome security cameras mounted along the ceiling of a small business hallway',
+    },
+    sections: [
+      {
+        heading: 'The Quote That Didn\'t Include the System',
+        paragraphs: [
+          'A bakery owner called me after collecting what she thought were three comparable quotes. The first was $1,100 for four cameras. The second was $2,900. The third came in over $4,000, and she was convinced two companies were trying to rob her. That gap is the small business security camera system cost problem in miniature. Then we put the proposals side by side. The cheap quote was four consumer cameras, no recorder, no cable plan, no battery backup, and a monthly subscription she hadn\'t noticed. The expensive quote included solid-copper cable, an eight-channel NVR, a surveillance drive, a UPS, and enough spare capacity to add the back-door camera she already knew she needed.',
+          'That is the trap inside the small business security camera system cost question. A camera is visible, simple, and easy to price. The system around it is invisible: storage, cabling, network power, retention, user access, maintenance, and the labor required to make everything survive a real workday. Those hidden pieces are why one quote can honestly be triple another without either contractor lying.',
+          'I install systems in shops, offices, restaurants, and small warehouses across the US and Canada. The honest answer is that most serious small-business installations cost more than the online kit advertisement suggests and less than the enterprise integrator wants you to fear. Here\'s how to budget with your eyes open.',
+        ],
+      },
+      {
+        heading: 'The Short Answer: What a Small Business Security Camera System Costs',
+        paragraphs: [
+          'For planning purposes in late 2026, a sensible owner-installed four-camera PoE system usually lands around $800 to $1,500 in equipment, assuming you already have a suitable network and can run cable yourself. A professionally installed four-to-six-camera system for a retail store or office commonly budgets around $2,200 to $4,500. Eight-to-twelve-camera restaurants, clinics, and small warehouses often land between $4,500 and $9,000. Sixteen cameras or a complicated multi-building site can push past $10,000 without being extravagant.',
+          'Those are budgeting ranges, not universal quotes. A clean drop ceiling is a different job from a brick restaurant with no attic access. A register camera can be a short, easy run; a rear-alley camera may need conduit, weather sealing, and a ladder or lift. Camera count matters, but the building usually matters more.',
+          'If a quote seems low, ask what it excludes. If it seems high, ask what it includes. The correct comparison is cost per usable year of evidence, with the building, storage target, and expansion plan written into the number.',
+        ],
+      },
+      {
+        heading: 'Hardware: Real Prices Beat Package Myths',
+        paragraphs: [
+          'The hardware spread is wider than most buyers expect. Reolink\'s RLK8-410B4 — an eight-channel NVR kit with four cameras and a 2TB drive — was listed in the company\'s US store at $459.99 when I checked today. The standalone RLN8-410 recorder was listed at $297.49 with a preinstalled 2TB drive, while the 16-channel RLN16-410 was $459.99. Those are real prices, and they explain why budget PoE systems can look incredibly attractive.',
+          'Now compare the more network-centric route. Ubiquiti\'s G6 Bullet and G6 Turret are each listed at $199 in the US store. Four cameras cost $796 before tax. The company\'s UNVR recorder is $299, but it doesn\'t include hard drives, so you still need surveillance storage. Suddenly a four-camera UniFi hardware bill is roughly $1,100 before drives, cable, mounts, a UPS, or labor. That doesn\'t make it overpriced — the ecosystem is cleaner, the software is strong, and the hardware feels more grown-up — but it is not the same budget class as a boxed kit.',
+          'Commercial brands such as Axis cost more, often justified by warranties, cybersecurity controls, image tuning, and support. The mistake isn\'t buying inexpensive hardware; it\'s expecting it to behave like managed infrastructure. If you\'re comparing recorder architectures, our [security camera cloud storage vs NVR cost breakdown](/blog/security-camera-cloud-storage-vs-nvr) shows why the cheapest box can become expensive when it doesn\'t fit the retention job.',
+        ],
+      },
+      {
+        heading: 'Installation Labor Is Mostly Cabling, Not Mounting',
+        paragraphs: [
+          'People picture labor as drilling four holes and tightening a bracket. In a business, that\'s often the easy part. The real work is getting cable from the recorder location to each camera without damaging the building, violating code, or leaving a wire someone can snip. Installers have to think about ceiling type, insulation, fire blocks, masonry, roof access, conduit, weather penetration, and whether a cable path crosses customer areas or hidden mechanical spaces.',
+          'Power over Ethernet simplifies the camera end because one cable carries data and power, but it doesn\'t erase physics. Axis notes the standard Ethernet limit as about 100 meters, or 328 feet, before you need another switch, an extender, fiber, or a different design. Long warehouse runs and detached buildings change the price fast. PoE switches also have power budgets; a recorder with eight ports isn\'t automatically capable of feeding eight power-hungry cameras with heaters, zoom motors, or pan-tilt mechanisms. Our [PoE security camera guide](/blog/poe-security-cameras-explained) explains those power and cabling traps in detail.',
+          'That\'s why commercial labor often costs more than a simple suburban home install. You\'re paying for cable routing you won\'t see, terminations that pass inspection, correct aiming after dark, and a system your staff can operate on Monday morning.',
+        ],
+      },
+      {
+        heading: 'Storage Is a Cost Line, Not an Afterthought',
+        paragraphs: [
+          'Storage is where small-business budgets quietly fall apart. Continuous recording is the point of many commercial systems, yet buyers often size the recorder as if cameras only capture occasional motion clips. The right sizing inputs are camera count, resolution, frame rate, compression, hours per day, and retention days — exactly the variables Seagate asks for in its surveillance storage calculator.',
+          'Here\'s the scale in plain arithmetic. Eight cameras averaging 4 megabits per second each produce 32 megabits every second. Convert bits to bytes, multiply across a day, and you\'re writing roughly 346 gigabytes daily. Thirty continuous days needs about 10.4 terabytes before filesystem overhead, RAID protection, or future expansion. Drop the frame rate, use efficient H.265 compression, or reduce recording quality and the number shrinks. Add 4K cameras watching busy scenes and it grows.',
+          'Retention isn\'t just technical. It\'s operational. If inventory discrepancies surface weekly, seven days of footage may be useless before anyone checks. Many small businesses need 30 days because incidents are discovered late — but not every camera needs identical settings. The register camera may deserve longer retention and higher quality while an overview records more conservatively. Design beats blanket specifications.',
+        ],
+      },
+      {
+        heading: 'Subscriptions and Other Costs That Keep Billing You',
+        paragraphs: [
+          'Cloud cameras can absolutely make sense for a tiny office, a temporary suite, or one exposed doorbell. But the operating cost belongs in the budget. Ring\'s current Solo plan is $4.99 per month for one device; Multi is $9.99 per month for all devices at one location. Google Home Premium starts at $10 per month for 30 days of event video history, with the $20 tier adding longer event history and limited continuous recording. Those are consumer-friendly prices, not necessarily business-system prices, but they\'re useful examples of how monthly video costs accumulate.',
+          'For a business, the expensive hidden costs are boring: a UPS so the recorder doesn\'t die during a power blink, a replacement drive after years of continuous writes, firmware maintenance, a switch upgrade, remote-access cleanup after an employee leaves, and the occasional service call when someone moves a shelf into a camera\'s view. Together they\'re the difference between owning a system and merely owning cameras.',
+          'I also warn owners about managed-service creep. Some providers quote low installation numbers because they expect monthly monitoring, cloud licensing, or per-camera video-management fees. That model can be perfectly fair if support is genuinely included. Just don\'t compare it to a purchase-only system as if they\'re the same product.',
+        ],
+      },
+      {
+        heading: 'Three Realistic Budget Scenarios',
+        paragraphs: [
+          'For a small office or boutique with four camera positions, a careful owner-installed budget might be $500 to $900 for a PoE kit or equivalent cameras and recorder, plus $150 to $350 for cable, connectors, a small UPS, and mounting hardware. Call it $800 to $1,500 if nothing goes wrong. If you can\'t safely run cable, don\'t pretend labor is free — you\'re paying a professional or paying with your own time and risk.',
+          'For a retail store, café, or clinic with four to six important positions, I would budget $2,200 to $4,500 for a professional job using dependable midrange equipment. That range typically assumes a recorder with storage, a handful of wired cameras, clean cable paths, remote access setup, user training, and a battery backup. Brick walls, high exterior mounts, long rear-alley runs, or a requirement for license-plate detail can move the number upward. So can unnecessary 4K everywhere; good design saves money by putting expensive capability only where evidence demands it.',
+          'For an eight-to-twelve-camera restaurant, warehouse, or multi-entrance office, $4,500 to $9,000 is a reasonable planning band. Larger projects need more than extra cameras: more storage, more switch ports, more cable management, sometimes a rack, sometimes VLAN work with IT. Sixteen-plus cameras can exceed $10,000 quickly, especially across multiple buildings. The right response isn\'t panic. It\'s a written scope that separates must-have evidence from nice-to-have coverage.',
+          'If you\'re still early in the planning stage, our [2026 camera installation cost guide](/blog/security-camera-installation-cost-2026) covers the per-camera labor side. Use that number for the mounting conversation, then use this article to budget everything around it.',
+        ],
+      },
+      {
+        heading: 'How to Lower the Cost Without Weakening the Evidence',
+        paragraphs: [
+          'Start by shrinking the problem to the evidence you actually need. Identify faces at entrances, hands at cash handling points, vehicle movement at gates, and the back door where inventory leaves. That usually means overlapping coverage at a few critical chokepoints rather than a shallow view of every square foot. One camera aimed correctly at a register approach is worth more than two cameras showing a dramatic wide shot of the ceiling.',
+          'Next, standardize the boring parts. Use wired cameras where the building is permanent. Leave spare channels in the recorder. Run one extra cable while the ceiling is open if expansion is likely. Keep the recorder in a ventilated, lockable location and put it on a UPS. None of that is glamorous, but it\'s cheaper than ripping out a dead-end system after year one.',
+          'Finally, be honest about who will operate it. If nobody wants to manage user accounts, firmware, hard drives, or exports, paying for competent installation and support isn\'t wasted money. A properly scoped [professional security camera installation](/services/security-camera-installation) can cost more on day one and less over five years because the system is designed once instead of patched together after every failure.',
+        ],
+      },
+      {
+        heading: 'FAQ: Small Business Security Camera Costs',
+        paragraphs: [
+          'These are the questions owners ask once the equipment cart stops looking like the whole answer.',
+        ],
+        list: [
+          'How much does one business security camera cost installed? A simple camera position may add only a few hundred dollars to an existing wired system; a difficult exterior run can cost several times more. Price the position, not just the camera.',
+          'Is a cheap PoE kit good enough for a small business? Sometimes, especially for four or fewer indoor positions. Its weaknesses are usually storage headroom, support, camera durability, and expansion flexibility rather than the initial image quality.',
+          'Do I need continuous recording or motion recording? Retail cash handling, inventory areas, entrances, and liability-prone spaces usually benefit from continuous recording. Low-traffic overview areas may be fine with well-configured motion or schedules.',
+          'How much should I budget monthly? A local NVR system may have no recording subscription, but budget for maintenance, electricity, eventual drive replacement, and support. Cloud or managed systems can range from under $10 monthly to much more per location or camera.',
+          'Can I install it myself? Yes, if you can run cable safely, configure network access securely, and test nighttime video properly. If the answer to any of those is no, professional labor is usually cheaper than fixing a bad install later.',
+        ],
+      },
+      {
+        heading: 'The Bottom Line',
+        paragraphs: [
+          'A small business security camera system isn\'t a four-camera box with a labor fee. It\'s hardware, cabling, storage, power protection, network access, retention, and the human time required to keep it useful. Budget $800 to $1,500 for a careful owner-installed small system, several thousand for a professionally installed retail or office system, and more when camera count or building complexity rises.',
+          'The best quote isn\'t the cheapest one. It\'s the one that tells you exactly what evidence you\'ll have, how long you\'ll keep it, what happens when power or internet fails, and how much it will cost to add the camera you already know you\'ll want next year.',
+        ],
+      },
+    ],
+    relatedSlugs: ['security-camera-installation-cost-2026', 'poe-security-cameras-explained', 'security-camera-cloud-storage-vs-nvr'],
+  },
+  {
     "slug": "bullet-vs-dome-vs-turret-cameras",
     "title": "Bullet vs Dome vs Turret Cameras: What Actually Matters",
     "excerpt": "The housing shape changes deterrence, tamper resistance, glare, cleaning, and aiming. It does not magically improve the image. An installer breakdown using real specs and prices.",
