@@ -19,6 +19,108 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: '4k-vs-1080p-security-cameras',
+    title: '4K vs 1080p Security Cameras: What You Actually Gain',
+    excerpt: '4K has four times the pixels, but not four times the useful detail. The real answer depends on distance, lens width, bitrate, lighting, and what you need the footage to prove.',
+    description: '4K vs 1080p security cameras compared with real pixel-density math, storage costs, bitrate numbers, camera prices, and honest advice for homes and small businesses.',
+    date: '2026-12-27',
+    readTime: '10 min read',
+    category: 'Buying Guide',
+    image: {
+      src: '/img/blog/4k-vs-1080p-security-cameras.jpg',
+      alt: 'A compact outdoor security camera mounted under the eave above a residential driveway at dusk',
+    },
+    sections: [
+      {
+        heading: 'The Face I Still Couldn\'t Identify',
+        paragraphs: [
+          'A restaurant owner sent me a clip after someone forced open his back door at 2:40 in the morning. The camera had caught everything: the pry bar, the hoodie, the exact path across the alley. He was furious because the video was technically sharp but practically useless. The person\'s face occupied maybe twenty pixels across. You could see what happened, just not who did it. That job is why I take the 4K vs 1080p security cameras question seriously.',
+          'We upgraded two positions that week. One became a 4K camera covering the alley approach; the other stayed lower resolution because it watched a narrow door only eight feet away. Spending more everywhere would have been easy — and lazy. Resolution is not a moral virtue. It is a tool for putting enough pixels on the evidence you care about.',
+          'Retail marketing loses that distinction. Boxes shout 4K as if every lens, driveway, and network benefit equally. They don\'t. Sometimes 4K separates recognition from identification; sometimes it just doubles the storage bill while recording the same blurry shadow. Here\'s how I decide on real installations.',
+        ],
+      },
+      {
+        heading: '4K vs 1080p Security Cameras: What Resolution Really Means',
+        paragraphs: [
+          'A 1080p camera records 1920 pixels horizontally by 1080 vertically — about 2.1 million pixels per frame. A consumer 4K camera records 3840 by 2160, about 8.3 million pixels. That is four times the total pixel count. The part almost nobody explains is that linear detail only doubles. Horizontal resolution doubles, vertical resolution doubles, and the multiplication gives you the famous 4x.',
+          'Why care? Because identifying a face or license plate is a linear-detail problem before it\'s a total-pixel problem. If a face is 20 pixels wide in 1080p footage, the same scene captured with the same lens in 4K puts roughly 40 pixels across that face. That\'s meaningful. It is not magic, and it doesn\'t mean you can zoom endlessly like a television crime lab.',
+          'The comparison also assumes the lens and scene stay the same. Change the camera\'s field of view and the math changes with it. A wide 4K camera covering an entire backyard can provide less detail on the gate than a narrower 1080p camera aimed only at that gate. Resolution is the budget. The lens decides how that budget is spent.',
+        ],
+      },
+      {
+        heading: 'The Pixel-Density Math That Actually Matters',
+        paragraphs: [
+          'Security professionals use pixel density because megapixels alone don\'t describe what the camera sees. Axis summarizes the older IEC surveillance guideline this way: roughly 8 pixels per foot for detection, 20 for observation, 40 for recognition, and 80 for identification. Those are rounded field numbers, not promises. Lighting, motion, compression, and viewing angle can all make real footage worse.',
+          'Now run a simple example. Imagine two cameras with the same roughly 100-degree horizontal view, both aimed at a target 30 feet away. The visible scene is about 72 feet wide at that distance. Divide horizontal pixels by scene width and the 1080p camera gives about 27 pixels per foot. The 4K camera gives about 54. In ideal conditions, the first is closer to observation-level evidence; the second crosses the recognition range. Move the target to 20 feet and the scene narrows to about 48 feet: roughly 40 pixels per foot for 1080p and 80 for 4K, before real-world losses.',
+          '4K doesn\'t make every object sharper by a fixed amount. It buys you distance, width, or cropping room. If your camera is already close to a narrow target, extra pixels may add little. If you\'re trying to cover a wide driveway, yard, parking row, or warehouse aisle without multiplying cameras, those extra pixels can be the whole point.',
+        ],
+      },
+      {
+        heading: 'Where 4K Security Cameras Are Worth Buying',
+        paragraphs: [
+          'The strongest case for 4K is a wide scene where detail still matters. Driveways are the classic residential example. A wide lens can cover the garage doors, vehicles, and walkway in one view, but a person near the street quickly becomes small. A 4K sensor preserves more detail when you zoom into playback. It won\'t rescue terrible positioning, but it gives you more to work with.',
+          'Small businesses benefit even more because retail aisles, cash-wrap approaches, stockroom doors, reception areas, and parking rows are often wide and unforgiving. I like 4K where one camera must cover a broad zone and the owner may later crop into a smaller area — seeing the hand motion at the counter rather than merely two people standing there.',
+          '4K also makes sense when recorder and network capacity are already designed for it. A wired PoE system writing to a properly sized NVR can handle the extra bitrate cleanly. If you\'re comparing architectures, our [security camera cloud storage vs NVR cost breakdown](/blog/security-camera-cloud-storage-vs-nvr) explains why continuous high-resolution recording belongs in the storage design, not in a hopeful footnote.',
+          'One warning: moving license plates at night are not automatically a 4K feature. Plate capture depends on angle, distance, shutter speed, lighting, glare, and often a dedicated narrow-view camera. A wide 4K camera may record the vehicle beautifully and still produce a white rectangle where the plate should be.',
+        ],
+      },
+      {
+        heading: 'Where 1080p Is Still Perfectly Rational',
+        paragraphs: [
+          'The cheapest honest answer is sometimes 1080p. A camera watching a porch from ten feet away doesn\'t need to resolve a face across a parking lot. Neither does a camera above a narrow side door, an interior hallway, or a small office entrance. If the target is close and the lens isn\'t wasting pixels on empty space, 1080p can produce entirely usable evidence.',
+          'I also still consider 1080p for temporary or highly budget-sensitive systems. Ring\'s Stick Up Cam Plug-In shows why it remains common: the company lists it at $99.99 with 1080p video and a 110-degree horizontal field of view. It isn\'t a wired PoE recorder system, but it\'s inexpensive, easy to install, and often good enough for close-range awareness.',
+          'The catch is that 1080p is no longer automatically cheap. TP-Link\'s Tapo C310, a 2K outdoor camera rather than full 4K, was listed at $49.99 on sale when I checked. Reolink\'s 4K RLC-810A was listed at $99.99. So don\'t cling to 1080p because you assume higher resolution costs hundreds more. Sometimes it doesn\'t. Choose it because the position doesn\'t need more, or because your storage, Wi-Fi, or recorder budget matters more.',
+        ],
+      },
+      {
+        heading: 'The Storage and Network Bill Nobody Mentions',
+        paragraphs: [
+          'Higher resolution isn\'t free after checkout. Video has to be compressed, transmitted, indexed, and stored. SCW\'s installer guidance suggests around 2048 Kbps for 1080p at 30 frames per second using H.265, and around 4096 Kbps for 4K at the same frame rate. H.264 guidance is roughly double. Actual cameras vary with scene complexity, but those numbers are useful planning baselines.',
+          'Do the storage conversion and the difference becomes concrete. One megabit per second written continuously is about 10.8 gigabytes per day. A 2 Mbps 1080p stream is roughly 21.6 GB per camera per day. A 4 Mbps 4K stream is roughly 43.2 GB. Four cameras recording continuously for 30 days land around 2.6 TB at 1080p and 5.2 TB at 4K before overhead. H.264 can push that much higher; motion-only recording can reduce it substantially.',
+          'That affects real money. Larger surveillance drives cost more upfront, and cloud cameras use upload bandwidth instead of a local drive. It also affects quality: a 4K camera starved down to an aggressive bitrate can smear exactly when motion matters. I\'d rather have a properly encoded lower-resolution stream than a resolution badge backed by mush.',
+          'This is why storage and resolution should be designed together. Our guide to [the real cost of camera installation](/blog/security-camera-installation-cost-2026) shows the equipment side; the retention side is just as important. Buying four 4K cameras and then discovering your recorder only holds five days of footage is not a win.',
+        ],
+      },
+      {
+        heading: 'Lens, Sensor, and Light Beat the Resolution Label',
+        paragraphs: [
+          'The most disappointing 4K footage I\'ve reviewed came from cheap cameras with tiny sensors, noisy night images, and lenses covering far too much area. The files were technically 3840 by 2160. They were also ugly. Resolution counts pixels; it doesn\'t guarantee that those pixels contain clean information.',
+          'Sensor size, aperture, lens quality, dynamic range, infrared design, and compression all matter. So does the scene itself. A camera looking straight into sunrise or headlights has a harder job than one shaded under an eave. If night evidence matters, read resolution claims alongside our [security camera night vision guide](/blog/security-camera-night-vision-explained), because infrared range and color-night marketing create a whole second layer of confusion.',
+          'Lens width deserves special attention. TP-Link\'s field-of-view guidance shows how focal length changes coverage and effective detail. A wider lens puts fewer pixels on each foot of the scene; a narrower lens concentrates them. That\'s why a 1080p camera aimed tightly at a gate can outperform a 4K camera watching the entire yard. Before buying resolution, decide what the camera must prove: broad awareness, recognition, or identification.',
+        ],
+      },
+      {
+        heading: 'What Real 4K Cameras Cost Right Now',
+        paragraphs: [
+          'The encouraging news is that 4K no longer belongs only to enterprise budgets. Reolink\'s RLC-810A was listed at $99.99 in the company\'s US store when I checked: 3840 by 2160 video at 25 frames per second, PoE power, person and vehicle detection, infrared night vision rated to 100 feet, and microSD support up to 512 GB. That\'s serious hardware for the price, although I don\'t love relying on a camera-card-only design for important evidence.',
+          'Ubiquiti\'s G6 Bullet was listed at $199 in the US store and $285 in Canada. It\'s a 4K PoE camera with a 1/1.8-inch 8-megapixel sensor, 30 fps video, a 109.9-degree horizontal field of view, 30 meters of infrared night vision, and onboard smart detection. The hardware feels more polished than budget kit, but remember that the recorder and drives are separate costs in the UniFi ecosystem.',
+          'The mistake is comparing camera stickers and stopping there. A $99 camera that needs a larger NVR drive can cost more over five years than a lower-resolution camera in the wrong job — or less, if it prevents adding a second camera. Price the system: cameras, recorder, storage, cable, network capacity, installation, and maintenance. Then decide whether the extra resolution buys evidence or just a nicer spec sheet.',
+        ],
+      },
+      {
+        heading: 'FAQ: 4K vs 1080p Security Cameras',
+        paragraphs: [
+          'These are the questions I hear after customers understand that resolution is useful, but not magical.',
+        ],
+        list: [
+          'Is 4K always better than 1080p for security cameras? No. It\'s better when you need more detail across distance or width. Close, narrow views may gain little while still costing more storage and bandwidth.',
+          'Can a 1080p camera identify a face? Yes, if the subject is close enough, the lens is appropriate, lighting is decent, and compression isn\'t aggressive. Distance is the usual failure point, not the label on the box.',
+          'Do 4K security cameras use more internet data? Local PoE cameras recording to an NVR don\'t continuously use your internet upload. Cloud cameras do. Remote viewing uses bandwidth either way, but continuous recording architecture matters more.',
+          'Will 4K read license plates? Not by itself. Plate capture depends heavily on camera angle, distance, shutter behavior, lighting, glare, and vehicle speed. Dedicated plate-oriented views are far more reliable.',
+          'Should every camera in my system be 4K? Usually no. Mixed systems often make more sense: high resolution for wide or distant evidence areas, lower resolution for close controlled positions.',
+        ],
+      },
+      {
+        heading: 'The Bottom Line',
+        paragraphs: [
+          'If you\'re choosing between 4K vs 1080p security cameras, don\'t ask which number is bigger. Ask what the footage needs to prove, from how far away, under what lighting, and for how many days it must be stored. 4K doubles linear detail and can be absolutely worth it for driveways, wide yards, retail aisles, and parking areas. It can also waste money when the target is already close or the recorder can\'t hold the extra video.',
+          'The best camera system isn\'t the one with the most megapixels. It\'s the one whose evidence still answers the question after the incident: who, what, when, and where. If you want lens widths, camera positions, recorder capacity, and cable routes designed together, a [professional security camera installation](/services/security-camera-installation) should specify all of it before the first hole is drilled. Buy resolution with that job in mind, and the marketing noise gets much quieter.',
+        ],
+      },
+    ],
+    relatedSlugs: ['security-camera-cloud-storage-vs-nvr', 'security-camera-night-vision-explained', 'security-camera-installation-cost-2026'],
+  },
+  {
     slug: 'small-business-security-camera-system-cost',
     title: 'Small Business Security Camera System Cost in 2026: Real Budgets',
     excerpt: 'A camera cart total is not a system budget. Real small-business costs include cabling, storage, power protection, expansion room, and the subscriptions that keep charging after installation.',
