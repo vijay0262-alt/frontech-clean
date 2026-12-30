@@ -19,6 +19,111 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'license-plate-security-cameras',
+    title: 'License Plate Security Cameras: How to Actually Read Plates at Night',
+    excerpt: 'A wide 4K camera can record a beautiful vehicle and still miss the plate. Real plate capture depends on pixels on target, shutter speed, angle, lighting, and usually a dedicated narrow-view camera.',
+    description: 'License plate security cameras explained: pixel density, shutter speed, night glare, mounting angles, real camera prices, and when a dedicated LPR camera is worth installing.',
+    date: '2026-12-30',
+    readTime: '10 min read',
+    category: 'Buying Guide',
+    image: {
+      src: '/img/blog/license-plate-security-cameras.jpg',
+      alt: 'An outdoor security camera mounted near a garage and aimed down a residential driveway toward a vehicle at dusk'
+    },
+    sections: [
+      {
+        heading: 'The Hit-and-Run Clip That Looked Useful',
+        paragraphs: [
+          "At 6:17 on a wet Tuesday morning, a homeowner sent me eight seconds of driveway footage and one furious sentence: you can see the truck perfectly, so why can't you read the plate? He was right about the first part. The truck was sharp enough to identify the color, bed cover, even the ladder rack. The rear plate was a white rectangle with a smear through it.",
+          'That is the moment most people realize a license plate security camera is not simply a normal camera with more megapixels. Plate capture is a specialized evidence problem. The camera has to freeze a moving object, overcome reflective plate material, survive headlight glare, and put enough pixels on a target that may fill less than one percent of the frame.',
+          "I've seen the same failure with expensive 4K cameras, cheap Wi-Fi cameras, and professionally installed systems that were never aimed for plates. The good news is that this is solvable. The bad news is that a 4K or Smart Detection label does not solve it by itself."
+        ]
+      },
+      {
+        heading: 'What Makes a License Plate Security Camera Different?',
+        paragraphs: [
+          'Start with the job. An overview camera answers broad questions: did someone enter the driveway, what kind of vehicle pulled in, which way did it leave? A plate camera answers one narrow question: what characters were on that plate at the capture point? Those jobs fight each other. A wide view is great for context and terrible for plate detail. A tight plate view is excellent for characters and almost useless for watching the whole yard.',
+          'There is also a difference between capture and recognition. Capture means the image is readable when a human reviews it. Recognition means software finds the plate, reads it automatically, compares it with a list, and may trigger an alert or open a gate. Many consumer articles mash those together. They are not the same product, and the price difference is not small.',
+          'For most homes, the realistic goal is reliable capture at a controlled chokepoint: the driveway entrance, alley gate, parking stall, or private lane. Recognition makes sense when a business needs searchable plate events or automatic access control. If you only want evidence after a hit-and-run, full recognition software is often unnecessary.'
+        ]
+      },
+      {
+        heading: 'Pixels on the Plate Beat Megapixels on the Box',
+        paragraphs: [
+          "The useful number is not 2K, 4K, or 8MP. It is how many pixels land across the plate. Axis's license plate capture white paper explains that the smallest line or gap in a character needs enough sensor pixels to preserve contrast. Using a European plate as the example, Axis puts the bare imaging floor near 74 pixels across the full plate, while many recognition systems want about 100 to 150 pixels. North American plates differ, but the imaging principle does not.",
+          'That is why a 4K camera covering an entire street can lose to a lower-resolution camera zoomed into one lane. If the plate fills only 40 pixels in the wide view, post-incident zooming cannot invent the missing detail. Digital zoom enlarges blur. Optical zoom narrows the lens before capture, which is the version that helps evidence.',
+          "This is where varifocal cameras earn their keep. Reolink's RLC-811A is a consumer PoE camera with 4K resolution and a 5x optical zoom lens whose horizontal view runs from about 105 degrees wide to 31 degrees telephoto. That does not make it a dedicated plate reader, but the telephoto end gives you a fighting chance at one driveway lane. Our [4K vs 1080p security camera comparison](/blog/4k-vs-1080p-security-cameras) explains why resolution helps only when the lens and distance put enough pixels on the subject."
+        ]
+      },
+      {
+        heading: 'Why Plates Turn White or Smear at Night',
+        paragraphs: [
+          "Night plate capture is a nasty little physics problem. Many plates use retroreflective material. Instead of scattering light in every direction, the coating sends much of it back toward the source. When the camera's infrared LEDs or white spotlight sit beside the lens, the plate can bounce that light straight into the sensor. The result is the familiar glowing white rectangle. Reolink's support documentation describes this as normal behavior when built-in night lighting is on.",
+          "The lazy conclusion is that infrared is bad. That isn't quite right. Specialized plate cameras use carefully controlled IR because it is invisible to drivers and can produce excellent contrast. The real problem is uncontrolled exposure: too much gain, too slow a shutter, poorly positioned light, or firmware that cannot prioritize the plate. A general-purpose camera is tuned to make the whole scene look pleasant, which often means brightening the plate into oblivion.",
+          'Motion blur is the second killer. Most cameras slow the shutter in low light because a longer exposure gathers more light. That is fine for a person on a porch and awful for a moving vehicle. Axis publishes recommended maximum shutter times by speed and camera angle. At a 20-degree angle and about 50 km/h, its table calls for roughly 2.9 milliseconds — about 1/345 second. At about 80 km/h, the recommendation drops to 1.8 milliseconds, roughly 1/556 second. At a nearly head-on 5-degree angle, the shutter can be slower because the vehicle is not crossing the image as quickly.',
+          'Shorter exposures collect less light, so the camera needs stronger illumination, a better sensor, or a closer target. Axis notes that usable IR range can fall sharply at fast plate-capture shutter settings. Spec-sheet night distance therefore does not guarantee plate distance. Our [security camera night vision guide](/blog/security-camera-night-vision-explained) covers the broader infrared-versus-color decision, but plate capture is stricter.'
+        ],
+        list: [
+          "White plate: retroreflection plus overexposure from the camera's own light.",
+          'Smeared characters: motion blur from a shutter too slow for the vehicle angle and speed.',
+          'Dark scene after forcing a fast shutter: not enough usable light.',
+          'Perfect daylight plate, useless night plate: nighttime exposure has not been tuned.'
+        ]
+      },
+      {
+        heading: 'Mounting Geometry: The Part Installers Obsess Over',
+        paragraphs: [
+          "If you remember one rule, make it this: get the plate view as close to head-on as the property allows. Axis recommends keeping the total angle below 30 degrees, and Reolink's plate-exposure guidance pushes for a horizontal yaw angle within about 20 degrees where possible. As the camera moves farther to the side, characters compress, vehicles cross the frame faster, headlights enter the lens more directly, and the plate may hide behind the bumper line.",
+          "Height matters too. A camera high under the eave looks down on the hood, roofline, and pavement. Axis's access-control guidance uses a mounting height around half the capture distance; for a target 13 feet away, that suggests roughly 6.5 feet high. Reolink gives a broad 2 to 3 meter mounting range, about 6.6 to 9.8 feet, for suitable installations. Those are starting points, not commandments, because driveway slope, vehicle height, lens choice, and obstructions change the answer.",
+          'In practice, I look for a natural slowing point before choosing hardware. A gate, tight driveway entrance, speed bump, or sharp turn is gold. Cars compress into a predictable path, speed drops, and the plate stays in the capture zone longer. A straight open lane where vehicles enter at 30 mph is much harder. Sometimes the correct installation is not a better camera; it is moving the capture point or accepting that the public street is outside what your property can control.'
+        ]
+      },
+      {
+        heading: 'What the Real Hardware Tiers Cost',
+        paragraphs: [
+          'The first tier is a general-purpose zoom camera. Reolink listed the RLC-811A at US$139.99 when I checked its official product page. That buys 4K resolution, a 5x optical zoom, PoE power, infrared night vision rated up to 30 meters, and a 450-lumen spotlight. At a controlled residential distance, that class of camera can sometimes produce readable plates. It is not a true LPR camera, and many consumer models give limited control over shutter priority, gain, plate exposure, or recognition logic.',
+          "The second tier is a dedicated plate camera. Ubiquiti's UniFi AI LPR was listed at US$499 in the US store and CA$715 in the Canadian store before the checkout surcharge shown by each storefront. The specification is revealing: 4K resolution, 3x optical zoom, a 15 meter IR capture distance, PoE+ power, and optimization for recognizing plates on vehicles moving up to 90 km/h. Ubiquiti also warns that at night the camera is optimized for plates rather than the rest of the vehicle scene, so additional cameras are still needed for broader detail. That is not a defect. It is the cost of specialization.",
+          'Commercial LPR systems add vendor analytics, lane design, server licensing, and gate or parking integration. I am not going to invent one universal price because quotes vary wildly. Camera hardware is only part of the invoice. Cable paths, network equipment, retention, weatherproofing, aiming time, and night tuning often decide whether the project stays sensible.'
+        ]
+      },
+      {
+        heading: 'The Two-Camera Setup That Works Best',
+        paragraphs: [
+          "For most homes and small businesses, the design I trust is boring: one wide overview camera plus one narrow plate camera. The overview camera records context — vehicle color, direction, damage, occupants, cargo, and what happened before or after the plate passed. The plate camera watches only the chokepoint. Neither is asked to do the other's job.",
+          'Wired power matters. A plate camera may run a faster shutter, stronger IR, continuous recording, or heavier analytics than a typical battery camera. That is a bad match for a device that sleeps, wakes on PIR motion, and starts recording after the important half-second has passed. Battery cameras have their place, but dependable plate evidence usually belongs on PoE or another properly powered wired design. Our [PoE security camera guide](/blog/poe-security-cameras-explained) explains why one solid-copper Ethernet run is often the reliability difference.',
+          'Recording design matters too. Use continuous recording if the recorder and storage budget allow. Motion-only recording can work at a controlled entrance, but a missed trigger is worthless when the vehicle is already gone. Keep camera time synchronized, preserve the original export rather than a phone-screen recording, and retain enough days for incidents people may not discover immediately.',
+          'This is where a site survey pays for itself. A good installer measures the lane, checks headlight angles, and tests the lens at the real capture distance before drilling. If you want that designed rather than guessed, a [professional security camera installation](/services/security-camera-installation) should include plate geometry and night testing — not just a camera screwed high into the soffit.'
+        ]
+      },
+      {
+        heading: 'When I Talk People Out of Plate Capture',
+        paragraphs: [
+          'Sometimes the honest answer is no. A high second-story camera aimed sideways at a fast public lane may produce expensive disappointment. If trees, parked cars, gates, or snowbanks block the capture zone for half the year, hardware will not fix the geometry. If vehicles approach unpredictably from several directions, one narrow camera may never cover the right lane.',
+          'There is also a boundary question. Pointing a camera at your own driveway entrance is one thing. Building a system whose real purpose is tracking every neighbor or passing car is another. Even where recording public-view video is lawful, access, retention, and misuse matter. Keep footage secured, limit who can review it, retain it only as long as needed, and do not post plate clips online to shame people.',
+          'Finally, do not use plate capture as a substitute for lighting, locks, gates, or an overview system. A readable plate helps after an incident. It does not prevent the bad turn into your driveway, and it does not tell you what a person did once they left the vehicle.'
+        ]
+      },
+      {
+        heading: 'FAQ: License Plate Security Cameras',
+        paragraphs: [
+          'These are the questions I hear after someone has already reviewed a disappointing clip.'
+        ],
+        list: [
+          'Can a normal 4K security camera read license plates? Sometimes, at close range, in good light, with a narrow lens and a slow or predictable vehicle. It is not guaranteed just because the camera is 4K.',
+          "Why is my plate white at night? Usually because retroreflective plate material is bouncing the camera's own IR or white light back into the lens while the exposure system over-brightens it.",
+          'Do I need a special LPR camera for a driveway? Not always. If vehicles slow at a controlled entrance and the camera can be mounted low with a shallow angle, a varifocal general camera may be enough.',
+          'Will a video doorbell capture plates? Usually no. Doorbells are aimed at people near the entrance, use wide lenses, and often sit too close or too high for a clean driveway plate shot.',
+          'What is the single biggest mistake? Mounting high and wide because it looks cleaner, then expecting the camera to read a small moving plate at night.'
+        ]
+      }
+    ],
+    relatedSlugs: [
+      '4k-vs-1080p-security-cameras',
+      'security-camera-night-vision-explained',
+      'poe-security-cameras-explained'
+    ]
+  },
+  {
     slug: 'nvr-vs-dvr-security-systems',
     title: 'NVR vs DVR Security Systems: Should You Upgrade in 2026?',
     excerpt: 'DVRs still make sense when good coax is already in the walls. NVRs win on flexibility, analytics, and future expansion. The right answer depends on cabling, retention, and what you need footage to prove.',
