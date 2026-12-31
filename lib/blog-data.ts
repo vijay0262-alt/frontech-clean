@@ -19,6 +19,118 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "2-8mm-vs-4mm-security-camera-lens",
+    title: "2.8mm vs 4mm Security Camera Lens: Which One Should You Choose?",
+    excerpt: "A 2.8mm lens sees more of the scene. A 4mm lens puts more detail on the target. The right choice depends on distance, identification goals, sensor size, and whether you need evidence or simple awareness.",
+    description: "2.8mm vs 4mm security camera lens comparison with real field-of-view numbers, DORI identification distances, pixel-density math, product prices, and installer advice.",
+    date: "2026-12-31",
+    readTime: "10 min read",
+    category: "Buying Guide",
+    image: {
+      src: "/img/blog/2-8mm-vs-4mm-security-camera-lens.jpg",
+      alt: "Two outdoor security cameras mounted side by side showing different lens views across a residential driveway",
+    },
+    sections: [
+      {
+        heading: "The Backyard Clip That Started the Lens Argument",
+        paragraphs: [
+          "A homeowner in Calgary sent me two still frames after a midnight break-in attempt. In the first, you could see the whole side yard, the gate, the barbecue, even the neighbor's fence line. In the second, the intruder's face filled enough of the frame to recognize a beard, a ball cap, and a dark jacket. He wanted to know which camera was broken. Neither was. They were simply different focal lengths doing different jobs.",
+          "That is the real question behind the 2.8mm vs 4mm security camera lens decision. The wide camera caught context. The narrower camera caught detail. If the police need to know where someone went, the wide shot helps. If they need to know who it was, the tighter shot often matters more.",
+          "I've watched people buy the widest lens available because coverage sounds safer. I've also watched small businesses install narrow cameras everywhere and end up with beautiful views of empty pavement while missing the door someone actually used. The right answer is not one magic millimeter number. It's matching the lens to the distance and the evidence you expect."
+        ]
+      },
+      {
+        heading: "2.8mm vs 4mm Security Camera Lens: The Short Answer",
+        paragraphs: [
+          "Choose 2.8mm when the camera is close to a broad area and you need awareness across it: a small front yard, a porch, a shop floor, an office entrance, or a wide backyard. Choose 4mm when the target is farther away or naturally constrained: a driveway lane, a hallway, a gate, a side passage, a cash-wrap area, or the approach to a door.",
+          "The trade is simple but easy to underestimate. A 2.8mm lens usually gives a horizontal view around 100 to 110 degrees, depending on the sensor. A 4mm lens commonly lands around 75 to 95 degrees. TP-Link publishes those broad ranges across its VIGI camera line, and the real product datasheets I've checked fall inside them. Reolink's RLC-810A, for example, is rated at 101 degrees horizontal with the 2.8mm version and 87 degrees with the 4mm version.",
+          "Those 14 degrees do not sound dramatic. At 20 feet, though, they can mean roughly a 49-foot-wide scene versus a 38-foot-wide scene. That extra width is useful for context, but it spreads the same sensor pixels over more real-world space. Detail drops fast."
+        ]
+      },
+      {
+        heading: "What Focal Length Actually Changes",
+        paragraphs: [
+          "The millimeter number is the lens focal length, not the size of the camera body and not a quality grade. A shorter focal length bends a wider slice of the world onto the sensor. A longer focal length magnifies a smaller slice. Same camera, same resolution, very different evidence.",
+          "Here is the part many comparison charts skip: the exact field of view also depends on sensor size and aspect ratio. A 2.8mm lens on one camera does not always match a 2.8mm lens on another. Hikvision's 4MP DS-2CD2347G2-LSU/SL turret lists 111.9 degrees horizontal at 2.8mm and 95.2 degrees at 4mm. TP-Link's VIGI C340 lists 102.5 degrees at 2.8mm and 76.3 degrees at 4mm. Both are honest specifications. They are just different optical and sensor combinations.",
+          "That is why I never choose from the millimeter label alone. I look at the manufacturer's horizontal field of view, the DORI distances if published, the mounting height, and the real target distance. If a brand hides those details and only says wide-angle, I treat that as a warning sign rather than a feature."
+        ],
+        list: [
+          "2.8mm: wider scene, smaller subjects, better close-range context.",
+          "4mm: narrower scene, larger subjects, better moderate-distance detail.",
+          "6mm and longer: tighter still, useful for corridors, lanes, and distant chokepoints.",
+          "Varifocal: adjustable focal length, usually at a higher hardware price."
+        ]
+      },
+      {
+        heading: "The Identification Math People Skip",
+        paragraphs: [
+          "Security marketing loves detection distance. Detection is the weakest useful standard. Axis explains the traditional DORI ladder this way: detection means knowing someone is present, observation means picking out clothing or other characteristics, recognition means telling whether it's someone you've seen before, and identification means identifying the person. Under the older IEC-based model Axis uses, identification calls for about 250 pixels per meter, or roughly 76 pixels per foot. Recognition is about half that.",
+          "Now apply that to a 4K camera. A 3840-pixel-wide sensor sounds huge until you spread it across a wide scene. At 20 feet, a 101-degree 2.8mm lens covers roughly 49 feet horizontally, giving about 79 pixels per foot before compression, angle, lens softness, and motion take their cut. At 30 feet, the same view spreads those pixels across about 73 feet — around 53 pixels per foot. You may recognize movement or clothing. You should not expect a courtroom-clean face.",
+          "An 87-degree 4mm lens covers roughly 38 feet at 20 feet, or about 101 pixels per foot. At 30 feet, it covers about 57 feet and still lands near 67 pixels per foot. That is the difference between footage that feels sharp on a phone and footage that preserves facial detail after compression. Resolution still matters, of course, but lens geometry decides how those pixels are spent. Our [4K vs 1080p security camera comparison](/blog/4k-vs-1080p-security-cameras) shows the other half of that equation.",
+          "Manufacturer DORI tables back this up. TP-Link's current guidance puts typical identification distance at roughly 5 to 6 meters for 2.8mm lenses and 6 to 8 meters for 4mm lenses. Hikvision's ColorVu turret datasheet is similarly sobering: 5.8 meters at 2.8mm and 7.7 meters at 4mm. That's about 19 feet versus 25 feet. Not 100 feet. Not whatever the box art implies."
+        ]
+      },
+      {
+        heading: "Where a 2.8mm Lens Wins",
+        paragraphs: [
+          "A 2.8mm lens is the right tool when the action happens close and the scene is wide. Porches are the obvious example. A camera mounted beside a front door often needs to capture the steps, the landing, the package area, and the walk leading away. A narrow lens can turn that into a portrait of one paving stone while missing the person stepping around it.",
+          "Small retail spaces also favor wider lenses. One camera high in a corner can watch the entrance, counter, and most of the floor. Is that enough for perfect identification at the back wall? Maybe not. But if the goal is incident context and close-range coverage, two narrow cameras may create more gaps than they solve.",
+          "Wide lenses are also forgiving when placement is imperfect. That doesn't mean careless placement is fine — it isn't, and our guide to [camera placement mistakes](/blog/camera-placement-mistakes) covers the worst offenders. It means a few degrees of aim error are less likely to remove the entire target from frame. For a homeowner adjusting a camera ladder-side with one hand, forgiveness matters."
+        ]
+      },
+      {
+        heading: "Where a 4mm Lens Wins",
+        paragraphs: [
+          "A 4mm lens starts making sense when the property naturally funnels movement. Driveways, side gates, hallways, alley entrances, warehouse aisles, and fenced passages are all good candidates. People cannot wander across the entire frame because the physical space already limits their path. You don't need to pay for width you won't use.",
+          "This is usually my default for a driveway overview when the camera is close enough to see the approach but not responsible for plates. The tighter view preserves more facial and clothing detail than a very wide lens while still giving context. It also reduces how much of a neighbor's property or public sidewalk ends up in the recording — a privacy benefit people rarely consider when chasing maximum coverage.",
+          "For plate capture, though, don't confuse 4mm with a real plate lens. Even a narrow fixed lens can be too wide once the car is 30 or 40 feet away, and night shutter speed becomes its own problem. Dedicated [license plate security cameras](/blog/license-plate-security-cameras) are a different design conversation. If plates are the goal, say that before buying anything."
+        ]
+      },
+      {
+        heading: "What Real Cameras Cost and Specify",
+        paragraphs: [
+          "Reolink makes this comparison unusually concrete because the RLC-810A is sold in fixed 2.8mm, 4mm, and 6mm versions. All three share the same 4K sensor, PoE power, 100-foot infrared rating, IP67 weather rating, and microSD support up to 512GB. The horizontal views are 101, 87, and 53 degrees respectively. When I checked Reolink's US store, the camera was listed at US$84.99; Reolink's own review describes the line as starting around US$99.99, so promotions clearly move the price. Either way, the lens choice itself doesn't cost extra.",
+          "The company's RLC-811A shows the cost of flexibility. It was listed at US$139.99 and uses a 2.7-13.5mm motorized varifocal lens with 5x optical zoom. That's about US$55 more than the discounted fixed-lens RLC-810A. You aren't paying for a better sensor. You're paying to adjust the view after installation, plus extras such as a spotlight and siren.",
+          "Ubiquiti takes another approach. The UniFi G5 Bullet was listed at US$129 before checkout surcharges, and its specifications emphasize the actual view — 84.4 degrees horizontal — without making the focal length the headline. That's roughly in the 4mm neighborhood for consumer cameras, but I prefer the published angle because it describes what you'll actually see. At the specialized end, Ubiquiti's AI LPR costs US$499 and uses a much tighter 4.1-12.3mm zoom range. Different problem, different budget."
+        ]
+      },
+      {
+        heading: "Fixed Lens vs Varifocal: When Flexibility Pays",
+        paragraphs: [
+          "Fixed lenses are cheaper, simpler, and often optically solid for the price. They are ideal when the target distance is obvious: a porch camera, a garage camera, a camera watching one gate. The mistake is treating fixed as disposable. If you guess wrong, the camera doesn't become adjustable just because the app has digital zoom. Digital zoom crops existing pixels; it can't recover coverage outside the original frame.",
+          "Varifocal cameras cost more because the lens can be adjusted across a range. Manual varifocal models need adjustment at the camera. Motorized versions let the installer zoom and focus from the recorder or software, which saves ladder time and makes night testing much easier. For commercial jobs, that labor saving can outweigh the hardware premium quickly.",
+          "Still, I don't recommend varifocal everywhere. Many homes need only two or three predictable views, and fixed lenses put more of the budget into resolution, lighting, or another camera position. Flexibility is valuable when the scene is uncertain, the target distance is long, or the owner wants evidence quality tuned carefully. It is not automatically better."
+        ]
+      },
+      {
+        heading: "How I Choose a Lens During a Site Survey",
+        paragraphs: [
+          "I start at the target, not the camera. If the owner cares about faces, I pace off the distance from the likely capture point to where a face must be readable. Under about 20 feet in a broad area, 2.8mm often survives the math. Beyond that — especially at 25 to 35 feet — I start favoring 4mm or tightening the design. If the only need is knowing that a vehicle entered, I can accept a much wider view.",
+          "Next I look for natural chokepoints. Gates, doors, narrow passages, and driveway entrances are gold because they let a narrower lens cover the important path without creating blind spots everywhere else. Then I test after dark. A lens that looks perfect at noon can produce weak infrared detail at 9 p.m., especially when the camera is aimed across a dark open yard.",
+          "Finally, I decide whether one camera is being asked to do two incompatible jobs. If the answer is yes, the correct fix is often two views: a wide overview plus a tighter evidence camera. A proper [professional security camera installation](/services/security-camera-installation) should make that distinction before the cable is pulled, not after the footage disappoints you."
+        ]
+      },
+      {
+        heading: "FAQ: 2.8mm vs 4mm Security Camera Lenses",
+        paragraphs: [
+          "These are the questions people ask after seeing how different the same property looks through two lenses."
+        ],
+        list: [
+          "Is 2.8mm or 4mm better for a front door? Usually 2.8mm if the camera covers a porch or close entry area. If the camera watches a longer walkway or driveway approach, 4mm may preserve better detail.",
+          "Can I digitally zoom a 2.8mm camera instead of buying 4mm? You can crop the image, but you can't create new detail. Digital zoom makes the remaining pixels bigger; optical lens choice puts more pixels on the target before recording.",
+          "Does 4K remove the need to choose the right lens? No. Higher resolution helps, but a wide 4K view still spreads pixels across more area. Lens choice decides how much of the sensor lands on the subject.",
+          "Why do two 2.8mm cameras have different viewing angles? Sensor size, aspect ratio, lens design, and manufacturer measurement methods all affect the final field of view. Trust the model-specific datasheet over the millimeter label alone.",
+          "Should every outdoor camera be 4mm? Definitely not. A porch, small yard, lobby, or corner-mounted retail camera often needs the wider 2.8mm view. Use 4mm where distance and chokepoints justify it."
+        ]
+      }
+    ],
+    relatedSlugs: [
+      "4k-vs-1080p-security-cameras",
+      "license-plate-security-cameras",
+      "camera-placement-mistakes"
+    ]
+  },
+  {
     slug: 'license-plate-security-cameras',
     title: 'License Plate Security Cameras: How to Actually Read Plates at Night',
     excerpt: 'A wide 4K camera can record a beautiful vehicle and still miss the plate. Real plate capture depends on pixels on target, shutter speed, angle, lighting, and usually a dedicated narrow-view camera.',
