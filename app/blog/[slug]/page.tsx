@@ -147,6 +147,33 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                   {section.paragraphs.map((p, j) => (
                     <p key={j} className={`mb-5 text-[1.05rem] leading-[1.8] text-[#374151]${i === 0 && j === 0 ? ' drop-cap' : ''}`}>{renderInlineLinks(p)}</p>
                   ))}
+                  {section.table && (
+                    <div className="mb-6 overflow-x-auto rounded-2xl border border-[#dbe7fb] shadow-sm">
+                      <table className="min-w-[760px] w-full border-collapse bg-white text-left text-sm">
+                        {section.table.caption && (
+                          <caption className="border-b border-[#dbe7fb] bg-[#f0f4ff] px-5 py-3 text-left font-semibold text-[#1a1a1a]">
+                            {section.table.caption}
+                          </caption>
+                        )}
+                        <thead>
+                          <tr className="bg-[#003d7a] text-white">
+                            {section.table.headers.map((header, headerIndex) => (
+                              <th key={headerIndex} className="px-4 py-3 text-xs font-black uppercase tracking-[0.12em]">{header}</th>
+                            ))}
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {section.table.rows.map((row, rowIndex) => (
+                            <tr key={rowIndex} className={rowIndex % 2 === 0 ? 'bg-white' : 'bg-[#f8fafd]'}>
+                              {row.map((cell, cellIndex) => (
+                                <td key={cellIndex} className="border-t border-[#e3eaf5] px-4 py-4 align-top leading-relaxed text-[#374151]">{renderInlineLinks(cell)}</td>
+                              ))}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  )}
                   {section.list && (
                     <ul className="mb-5 space-y-2.5 rounded-2xl border border-[#dbe7fb] bg-[#f0f4ff] p-6">
                       {section.list.map((item, k) => (
